@@ -1,0 +1,2 @@
+k=6 dimension=336 solver=optimal t=0.0635743104
+exact PD checks passed; f <= 3179/50000; p_cl <= 15679/25000 = 0.627160000

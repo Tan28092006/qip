@@ -1,0 +1,2 @@
+k=7 dimension=480 solver=optimal t=0.0634254437
+exact PD checks passed; f <= 63431/1000000; p_cl <= 313431/500000 = 0.626862000

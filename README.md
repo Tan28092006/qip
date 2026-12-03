@@ -1,6 +1,10 @@
-# Two-copy discrimination: checks for Appendices E–F (v2.4.22)
+# Two-copy discrimination: verification files
 
-These checks accompany *When do two copies suffice to distinguish classes in a frozen quantum circuit?* Clone this repository or extract the manuscript's ZIP attachment. Run the commands below in that directory with Python 3.12 (tested on 3.12.13). No dataset, network service, random seed or quantum hardware is used. The reference logs are for comparison; none is read by a checker. Use Python normally, **without `-O`**, since some exact checks use assertions.
+These checks accompany *When do two copies suffice to distinguish classes in a frozen quantum circuit?* The [v2.4.40 FabLab results](fablab-v2.4.40/) include the level-13 certificate, the new two-qubit instrument, and CPU replay instructions.
+
+## Original checks
+
+Clone this repository or extract the manuscript's ZIP attachment. Run the commands below in that directory with Python 3.12 (tested on 3.12.13). No dataset, network service, random seed or quantum hardware is used. The reference logs are for comparison; none is read by a checker. Use Python normally, **without `-O`**, since some exact checks use assertions.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -17,7 +21,7 @@ python c_q1b_exact.py witness
 
 `level7.npz` stores the symmetric **integer numerators** of the rounded proposal (common denominator `10^8`), the extension level, and the rounded scalar proposal in millionths. The replay command reconstructs the lifted operator from the circle parameters, adds rational slack and checks all three inequalities. Floating-point Cholesky proposes a congruence; the acceptance test uses integer arithmetic. The lower-bound and rank scripts regenerate their witnesses and check them rather than accepting a logged value.
 
-To check Appendix E's exact optimum **within the one-parameter basis family**, run `python -m pytest -q test_qip_classical_basis.py` with pytest installed. It evaluates the four characteristic polynomials at nine exact nodes, enough for the degree-eight identities. It does not establish a global optimum over classical measurements.
+To check the exact optimum **within the one-parameter basis family**, run `python -m pytest -q test_qip_classical_basis.py` with pytest installed. It evaluates the four characteristic polynomials at nine exact nodes, enough for the degree-eight identities. It does not establish a global optimum over classical measurements.
 
 To regenerate an SDP proposal instead of replaying the supplied one:
 

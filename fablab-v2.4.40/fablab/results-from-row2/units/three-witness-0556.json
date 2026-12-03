@@ -1,0 +1,39 @@
+{
+  "campaign": "b731e2ec13a5e588efed92fdbba2c7ed48b7a9f613daac413aedeb788035fc66",
+  "job": {
+    "name": "three-witness-0556"
+  },
+  "sha256": "05fd87dc2fb4892695b5d09d67e37967ba92b3af689182a74be5fc33ca24eccb",
+  "payload": {
+    "result": {
+      "starts": 256,
+      "rounds": 4,
+      "lbfgs_iterations": 40,
+      "seed": 2946651166,
+      "best": 0.6577088819576082,
+      "gap": 1.665729103761393e-05,
+      "gain_over_parity": 1.8659237368878756e-05,
+      "overlap_residual": 8.24400715787217e-08,
+      "top_scores": [
+        0.6577088577579439,
+        0.6577088585755706,
+        0.6577088591722174,
+        0.6577088617401861,
+        0.6577088668037365,
+        0.6577088687599641,
+        0.6577088722361204,
+        0.6577088819576082
+      ],
+      "isometry_error": 9.992033970671943e-16
+    },
+    "timing": {
+      "wall_s": 12.75124915316701,
+      "items": 256,
+      "items_per_s": 20.076464425167135,
+      "cuda_event_ms": 12751.5478515625,
+      "peak_alloc_MiB": 551.82080078125
+    },
+    "artifact": "three-witness-0556.npz",
+    "artifact_sha256": "689eee9c79cba71f8ee5e8f4d23060ca3c186db7a1d2b59e57e8b42993f8abae"
+  }
+}

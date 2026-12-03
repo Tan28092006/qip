@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-12-03T05:44:40+00:00",
+  "git_sha": "4d01df5",
+  "env": "local",
+  "python": "3.11.0rc1",
+  "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0",
+    "pennylane": "0.45.1",
+    "qiskit": "2.5.2"
+  },
+  "campaign": "3b5f69d1810805a44e510479edcdb7d833d3cfec401f375bf6dc9a67fa060ebd",
+  "environment": "FabLab",
+  "dataset": "synthetic; no external dataset",
+  "seed": 42,
+  "hardware": "NVIDIA A100-PCIE-40GB",
+  "limits": {
+    "torch_num_threads": 2,
+    "gpu_mem_fraction": 0.2,
+    "gpu_index": 0
+  },
+  "torch_version": "2.5.1+cu121",
+  "source_sha256": {
+    "experiments/nc32_qip_frontier/campaign.py": "9126999e0f10166e26525f7e421b5c2bfdc860bdb774f61173aae83e53da6daa",
+    "experiments/nc32_qip_frontier/run_fablab.sh": "3f433fd61a45873e49226873f3086bc9eb04cab63a8c9114013532738811ea60",
+    "experiments/nc32_qip_frontier/verify_dps.py": "311a7ba1a3a2413e5866b879946e5ef99b955a6f6157a73a955ff69bb23ddc7b",
+    "experiments/nc32_qip_frontier/hard_points.json": "48aed2a0aac31065ffa6a5a86b17305bbd6b0547604b849586049c936a31a52a",
+    "src/qhsi/models/qip_dps.py": "0af0ce0de3ba0bce4560505910b5745ed5608b41041441d019a8c88e72f1cdcf",
+    "src/qhsi/models/qip_instrument.py": "7635e878279cfc7c7617a01f67335d5790eb792e43b81e6d70b9aeabbb7befd7",
+    "src/qhsi/models/qip_noise.py": "a04456cd774c9567da72ea7bab2499b21eb07f88573a2cd3ee3e370ac83047d3",
+    "src/qhsi/models/qip_parity.py": "770c5d2a85759e13f4ee4bd1149af3adf8e5f51ab16025fa1e8a349383b46743",
+    "experiments/nc32_qip_fablab/campaign.py": "cfc89e4c5c5620e653fb9b4a7fd20d7f59348cba56e7aa0c6807a4e92ea71a22",
+    "experiments/nc32_qip_fablab/memory_rank.py": "79ab375f2bdd16fe52b1a226dcc85b433ea4a51be4105dedb0d304290df7b039",
+    "src/qhsi/utils/io.py": "2e421a6ad98c9840c6d3cc36f71d4a9b8edfcde9d49434d60209e94935a59ce3",
+    "src/qhsi/utils/runtime.py": "24b45d595355a199c7eb1290ee764790cc04da237d79040855930f3574bc750f",
+    "src/qhsi/paths.py": "ff8ff931ad1099c4924136699ea74c7de93b5f4002d482442965b2da50c139f5"
+  }
+}

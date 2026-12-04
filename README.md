@@ -1,6 +1,9 @@
 # Two-copy discrimination: verification files
 
-These checks accompany *When do two copies suffice to distinguish classes in a frozen quantum circuit?* The [FabLab results](fablab-v2.4.40/) include the level-13 certificate, the two-qubit instrument, and the completed three-site grid from Appendix E of v2.4.41, with CPU replay instructions.
+These checks accompany *When do two copies suffice to distinguish classes in a frozen quantum circuit?*
+
+- [Level-13 certificate, two-qubit instrument, sample-size calculation, and three-site grid](fablab-v2.4.40/).
+- [Appendix E four- to six-site results, earlier manuscript simulations, and the follow-up noise sweep](frontier-v2.4.41/).
 
 ## Original checks
 

@@ -1,0 +1,7630 @@
+{
+  "all_ok": true,
+  "checked": 1080,
+  "campaign": "2adc5543b7b4af3260a9c8cd225768057725ccffd0f04b956989088d69bce7db",
+  "profile": "full",
+  "hardware": "NVIDIA A100-PCIE-40GB",
+  "batches": 30,
+  "max_score_error": 4.440892098500626e-16,
+  "max_unitarity_error": 7.105427357601002e-15,
+  "classical_upper": 0.626305,
+  "fixed_exceeding": 364,
+  "exceeding": 610,
+  "minimum_success": 0.5972219988133864,
+  "maximum_success": 0.6406250000000027,
+  "maximum_gain": 0.07902657888027875,
+  "reference": {
+    "target_flip": 0.005,
+    "wait_over_t1": 0.02,
+    "t2_over_t1": 0.8,
+    "depolarize": 0.01,
+    "branch_flip": 0.01,
+    "success": 0.6355959794361886,
+    "decision_rule": "maximum likelihood on (y', z', t1, t2)",
+    "fixed_receiver_success": 0.6324938271653171,
+    "anchor_after_search": 0.6328985379426861,
+    "exceeds_ideal_classical_upper": true,
+    "margin_over_classical_upper": 0.009290979436188618,
+    "pairs_90": [
+      {
+        "sigma": 3,
+        "alpha": 0.0013498980316300933,
+        "n": 49487,
+        "critical": 31317,
+        "power": 0.9000103682654854,
+        "power_at_least_target_from": 49685,
+        "scanned": [
+          48061,
+          51036
+        ],
+        "exact_scan": false,
+        "lower_window_below_target": true,
+        "normal_approximation": 49548.035611421605
+      },
+      {
+        "sigma": 5,
+        "alpha": 2.866515718791933e-07,
+        "n": 106566,
+        "critical": 67532,
+        "power": 0.9000595934077693,
+        "power_at_least_target_from": 106737,
+        "scanned": [
+          103552,
+          109960
+        ],
+        "exact_scan": false,
+        "lower_window_below_target": true,
+        "normal_approximation": 106755.42137866908
+      }
+    ]
+  },
+  "timing": {
+    "completed_unit_wall_s": 685.5769883170724,
+    "cuda_event_ms": 685576.669921875,
+    "peak_alloc_MiB": 231.1259765625,
+    "units": 32
+  },
+  "archive_sha256": "a46dcfa90c3a57d39695d864328b4d35ffee63c03d5f81b0d61ac7044dbe6c76",
+  "noise": [
+    {
+      "unit": "noise-grid-0000",
+      "point": 0,
+      "stored": 0.6406250000000016,
+      "recomputed": 0.6406250000000017,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 1,
+      "stored": 0.6400392093508134,
+      "recomputed": 0.6400392093508134,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 2,
+      "stored": 0.6394537138707586,
+      "recomputed": 0.6394537138707586,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 3,
+      "stored": 0.6382836172431094,
+      "recomputed": 0.6382836172431096,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 4,
+      "stored": 0.635156250000001,
+      "recomputed": 0.6351562500000012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 5,
+      "stored": 0.6296875000000011,
+      "recomputed": 0.6296875000000011,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 6,
+      "stored": 0.640625000000002,
+      "recomputed": 0.6406250000000019,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 7,
+      "stored": 0.6400392093508133,
+      "recomputed": 0.6400392093508133,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 8,
+      "stored": 0.6395312500000023,
+      "recomputed": 0.6395312500000024,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 9,
+      "stored": 0.6384374999999997,
+      "recomputed": 0.6384374999999997,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 10,
+      "stored": 0.6351562500000009,
+      "recomputed": 0.635156250000001,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 11,
+      "stored": 0.6289678000221409,
+      "recomputed": 0.628967800022141,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 12,
+      "stored": 0.6406250000000022,
+      "recomputed": 0.6406250000000023,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 13,
+      "stored": 0.6400781250000012,
+      "recomputed": 0.6400781250000012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 14,
+      "stored": 0.6394537138707596,
+      "recomputed": 0.6394537138707596,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 15,
+      "stored": 0.6382836172431098,
+      "recomputed": 0.6382836172431099,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 16,
+      "stored": 0.6347806416374571,
+      "recomputed": 0.6347806416374572,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 17,
+      "stored": 0.6296875000000013,
+      "recomputed": 0.6296875000000014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 18,
+      "stored": 0.6406250000000027,
+      "recomputed": 0.6406250000000029,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 19,
+      "stored": 0.6400392093508134,
+      "recomputed": 0.6400392093508134,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 20,
+      "stored": 0.6395312500000008,
+      "recomputed": 0.6395312500000008,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 21,
+      "stored": 0.6382836172431094,
+      "recomputed": 0.6382836172431094,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 22,
+      "stored": 0.634780641637456,
+      "recomputed": 0.6347806416374561,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 23,
+      "stored": 0.6289678000221411,
+      "recomputed": 0.6289678000221411,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 24,
+      "stored": 0.6406250000000022,
+      "recomputed": 0.6406250000000023,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 25,
+      "stored": 0.6400392093508132,
+      "recomputed": 0.6400392093508132,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 26,
+      "stored": 0.6394537138707581,
+      "recomputed": 0.6394537138707582,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 27,
+      "stored": 0.6384375000000014,
+      "recomputed": 0.6384375000000015,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 28,
+      "stored": 0.6347806416374571,
+      "recomputed": 0.6347806416374571,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 29,
+      "stored": 0.6296875000000012,
+      "recomputed": 0.6296875000000012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 30,
+      "stored": 0.6386259539808632,
+      "recomputed": 0.6386259539808633,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 31,
+      "stored": 0.638010960779829,
+      "recomputed": 0.6380109607798289,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 32,
+      "stored": 0.63739595919977,
+      "recomputed": 0.63739595919977,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 33,
+      "stored": 0.6361659267840007,
+      "recomputed": 0.6361659267840007,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 34,
+      "stored": 0.632435285502039,
+      "recomputed": 0.6324352855020392,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0000",
+      "point": 35,
+      "stored": 0.6270718096509549,
+      "recomputed": 0.6270718096509549,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 0,
+      "stored": 0.6391896780042612,
+      "recomputed": 0.6391896780042613,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 1,
+      "stored": 0.6385539610230933,
+      "recomputed": 0.6385539610230934,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 2,
+      "stored": 0.6379978369236832,
+      "recomputed": 0.6379978369236836,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 3,
+      "stored": 0.6369197782631566,
+      "recomputed": 0.6369197782631567,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 4,
+      "stored": 0.633684709471981,
+      "recomputed": 0.6336847094719811,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 5,
+      "stored": 0.6282937530650949,
+      "recomputed": 0.6282937530650952,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 6,
+      "stored": 0.6394214396453122,
+      "recomputed": 0.6394214396453121,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 7,
+      "stored": 0.6388812710149882,
+      "recomputed": 0.6388812710149882,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 8,
+      "stored": 0.6383376728232149,
+      "recomputed": 0.6383376728232149,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 9,
+      "stored": 0.63704327675865,
+      "recomputed": 0.63704327675865,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 10,
+      "stored": 0.6339982133246869,
+      "recomputed": 0.6339982133246871,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 11,
+      "stored": 0.6277858407394259,
+      "recomputed": 0.6277858407394259,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 12,
+      "stored": 0.6398711049090458,
+      "recomputed": 0.6398711049090456,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 13,
+      "stored": 0.6392400952342893,
+      "recomputed": 0.6392400952342892,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 14,
+      "stored": 0.638804728315571,
+      "recomputed": 0.6388047283155711,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 15,
+      "stored": 0.6377180563349261,
+      "recomputed": 0.6377180563349261,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 16,
+      "stored": 0.6340058248419965,
+      "recomputed": 0.6340058248419964,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 17,
+      "stored": 0.6289339066408737,
+      "recomputed": 0.6289339066408739,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 18,
+      "stored": 0.6400995168310888,
+      "recomputed": 0.6400995168310888,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 19,
+      "stored": 0.6395165448518589,
+      "recomputed": 0.6395165448518589,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 20,
+      "stored": 0.6389332270325558,
+      "recomputed": 0.6389332270325558,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 21,
+      "stored": 0.6377665895385699,
+      "recomputed": 0.63776658953857,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 22,
+      "stored": 0.6347120621896227,
+      "recomputed": 0.6347120621896228,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 23,
+      "stored": 0.6292666939965894,
+      "recomputed": 0.6292666939965893,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 24,
+      "stored": 0.6366893761053505,
+      "recomputed": 0.6366893761053503,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 25,
+      "stored": 0.6360840166524514,
+      "recomputed": 0.6360840166524514,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 26,
+      "stored": 0.635478657613624,
+      "recomputed": 0.635478657613624,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 27,
+      "stored": 0.6342679407064192,
+      "recomputed": 0.6342679407064191,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 28,
+      "stored": 0.6306357995065285,
+      "recomputed": 0.6306357995065285,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 29,
+      "stored": 0.6259933680514209,
+      "recomputed": 0.6259933680514209,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 30,
+      "stored": 0.6377737321270407,
+      "recomputed": 0.6377737321270409,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 31,
+      "stored": 0.6371583953151612,
+      "recomputed": 0.6371583953151614,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 32,
+      "stored": 0.6365524553554933,
+      "recomputed": 0.6365524553554933,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 33,
+      "stored": 0.6353752005321237,
+      "recomputed": 0.6353752005321237,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 34,
+      "stored": 0.631950737497369,
+      "recomputed": 0.631950737497369,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0036",
+      "point": 35,
+      "stored": 0.6269239840491607,
+      "recomputed": 0.6269239840491608,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 0,
+      "stored": 0.6382348349300399,
+      "recomputed": 0.63823483493004,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 1,
+      "stored": 0.6377009199930457,
+      "recomputed": 0.6377009199930458,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 2,
+      "stored": 0.6371659573058008,
+      "recomputed": 0.6371659573058011,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 3,
+      "stored": 0.6360949414256836,
+      "recomputed": 0.6360949414256837,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 4,
+      "stored": 0.6328858302814071,
+      "recomputed": 0.6328858302814072,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 5,
+      "stored": 0.6275363284958133,
+      "recomputed": 0.6275363284958135,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 6,
+      "stored": 0.6391629261217256,
+      "recomputed": 0.6391629261217255,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 7,
+      "stored": 0.638623350873706,
+      "recomputed": 0.6386233508737058,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 8,
+      "stored": 0.637877355455966,
+      "recomputed": 0.637877355455966,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 9,
+      "stored": 0.6370046408890495,
+      "recomputed": 0.6370046408890494,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 10,
+      "stored": 0.6337668625095505,
+      "recomputed": 0.6337668625095505,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 11,
+      "stored": 0.628371643591028,
+      "recomputed": 0.628371643591028,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 12,
+      "stored": 0.639692218809203,
+      "recomputed": 0.639692218809203,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 13,
+      "stored": 0.6391500633318397,
+      "recomputed": 0.6391500633318397,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 14,
+      "stored": 0.6384177200452021,
+      "recomputed": 0.6384177200452023,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 15,
+      "stored": 0.6372562643565971,
+      "recomputed": 0.6372562643565973,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 16,
+      "stored": 0.6337719910860892,
+      "recomputed": 0.6337719910860893,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 17,
+      "stored": 0.6279649626433716,
+      "recomputed": 0.6279649626433719,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 18,
+      "stored": 0.63122249594963,
+      "recomputed": 0.63122249594963,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 19,
+      "stored": 0.6306475202162558,
+      "recomputed": 0.6306475202162558,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 20,
+      "stored": 0.6300693400786629,
+      "recomputed": 0.6300693400786628,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 21,
+      "stored": 0.6289129856016444,
+      "recomputed": 0.6289129856016444,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 22,
+      "stored": 0.6259850608375935,
+      "recomputed": 0.6259850608375936,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 23,
+      "stored": 0.6258867421555613,
+      "recomputed": 0.6258867421555614,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 24,
+      "stored": 0.633642807900936,
+      "recomputed": 0.633642807900936,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 25,
+      "stored": 0.6330527022508455,
+      "recomputed": 0.6330527022508455,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 26,
+      "stored": 0.6324655775902097,
+      "recomputed": 0.6324655775902097,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 27,
+      "stored": 0.6312851816367041,
+      "recomputed": 0.6312851816367043,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 28,
+      "stored": 0.6280522315362829,
+      "recomputed": 0.628052231536283,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 29,
+      "stored": 0.6259262644200274,
+      "recomputed": 0.6259262644200274,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 30,
+      "stored": 0.6347644397120981,
+      "recomputed": 0.6347644397120982,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 31,
+      "stored": 0.6342543405576297,
+      "recomputed": 0.6342543405576297,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 32,
+      "stored": 0.6337293772293168,
+      "recomputed": 0.633729377229317,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 33,
+      "stored": 0.6327005618102086,
+      "recomputed": 0.6327005618102088,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 34,
+      "stored": 0.6295899540000263,
+      "recomputed": 0.6295899540000265,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0072",
+      "point": 35,
+      "stored": 0.6259729934424418,
+      "recomputed": 0.6259729934424421,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 0,
+      "stored": 0.6367034548574492,
+      "recomputed": 0.6367034548574492,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 1,
+      "stored": 0.6364829853790516,
+      "recomputed": 0.6364829853790517,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 2,
+      "stored": 0.6359541694399415,
+      "recomputed": 0.6359541694399415,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 3,
+      "stored": 0.6348962704350456,
+      "recomputed": 0.6348962704350457,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 4,
+      "stored": 0.6317236229622621,
+      "recomputed": 0.6317236229622623,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 5,
+      "stored": 0.6264355381833056,
+      "recomputed": 0.6264355381833057,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 6,
+      "stored": 0.6380425101087599,
+      "recomputed": 0.6380425101087599,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 7,
+      "stored": 0.637469961743814,
+      "recomputed": 0.637469961743814,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 8,
+      "stored": 0.6372402158997497,
+      "recomputed": 0.6372402158997498,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 9,
+      "stored": 0.635750874915904,
+      "recomputed": 0.6357508749159041,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 10,
+      "stored": 0.6329578929382682,
+      "recomputed": 0.6329578929382684,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 11,
+      "stored": 0.627604784333976,
+      "recomputed": 0.6276047843339763,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 12,
+      "stored": 0.625912474039596,
+      "recomputed": 0.625912474039596,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 13,
+      "stored": 0.6258984205607596,
+      "recomputed": 0.6258984205607596,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 14,
+      "stored": 0.6258501953173834,
+      "recomputed": 0.6258501953173836,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 15,
+      "stored": 0.6258804043987145,
+      "recomputed": 0.6258804043987145,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 16,
+      "stored": 0.6258129210208438,
+      "recomputed": 0.625812921020844,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 17,
+      "stored": 0.6257404154003008,
+      "recomputed": 0.6257404154003008,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 18,
+      "stored": 0.627144153584065,
+      "recomputed": 0.627144153584065,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 19,
+      "stored": 0.626586583144541,
+      "recomputed": 0.626586583144541,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 20,
+      "stored": 0.6260152078897465,
+      "recomputed": 0.6260152078897465,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 21,
+      "stored": 0.6259570901076437,
+      "recomputed": 0.6259570901076437,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 22,
+      "stored": 0.6259338637600396,
+      "recomputed": 0.6259338637600396,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 23,
+      "stored": 0.6258587940398006,
+      "recomputed": 0.6258587940398006,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 24,
+      "stored": 0.6293068851977444,
+      "recomputed": 0.6293068851977444,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 25,
+      "stored": 0.6288159284332915,
+      "recomputed": 0.6288159284332914,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 26,
+      "stored": 0.6283292358208812,
+      "recomputed": 0.6283292358208813,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 27,
+      "stored": 0.6267319438953123,
+      "recomputed": 0.6267319438953123,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 28,
+      "stored": 0.6255064864957661,
+      "recomputed": 0.6255064864957662,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 29,
+      "stored": 0.6258956644078356,
+      "recomputed": 0.6258956644078357,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 30,
+      "stored": 0.6335328013928045,
+      "recomputed": 0.6335328013928044,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 31,
+      "stored": 0.6330236968679481,
+      "recomputed": 0.6330236968679481,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 32,
+      "stored": 0.6325124121393613,
+      "recomputed": 0.6325124121393613,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 33,
+      "stored": 0.6314883590559772,
+      "recomputed": 0.6314883590559773,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 34,
+      "stored": 0.6284207532184765,
+      "recomputed": 0.6284207532184765,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0108",
+      "point": 35,
+      "stored": 0.625925700958587,
+      "recomputed": 0.6259257009585871,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 0,
+      "stored": 0.6355664624380162,
+      "recomputed": 0.6355664624380162,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 1,
+      "stored": 0.6355312070901735,
+      "recomputed": 0.6355312070901736,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 2,
+      "stored": 0.6350052957040246,
+      "recomputed": 0.6350052957040249,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 3,
+      "stored": 0.6326890070185855,
+      "recomputed": 0.6326890070185855,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 4,
+      "stored": 0.6308142860288106,
+      "recomputed": 0.6308142860288107,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 5,
+      "stored": 0.6259690891252712,
+      "recomputed": 0.6259690891252714,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 6,
+      "stored": 0.6257248427226854,
+      "recomputed": 0.6257248427226856,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 7,
+      "stored": 0.62571731786033,
+      "recomputed": 0.6257173178603301,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 8,
+      "stored": 0.6257121718335195,
+      "recomputed": 0.6257121718335195,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 9,
+      "stored": 0.625690789256653,
+      "recomputed": 0.6256907892566532,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 10,
+      "stored": 0.625645738287455,
+      "recomputed": 0.6256457382874552,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 11,
+      "stored": 0.6255863206535393,
+      "recomputed": 0.6255863206535394,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 12,
+      "stored": 0.6258384619509673,
+      "recomputed": 0.6258384619509672,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 13,
+      "stored": 0.6258333279764974,
+      "recomputed": 0.6258333279764973,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 14,
+      "stored": 0.6258187531028474,
+      "recomputed": 0.6258187531028472,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 15,
+      "stored": 0.6257069779031716,
+      "recomputed": 0.6257069779031716,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 16,
+      "stored": 0.6257574744627574,
+      "recomputed": 0.6257574744627573,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 17,
+      "stored": 0.6256780901340552,
+      "recomputed": 0.6256780901340552,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 18,
+      "stored": 0.625902739198785,
+      "recomputed": 0.625902739198785,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 19,
+      "stored": 0.6254583435883602,
+      "recomputed": 0.6254583435883598,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 20,
+      "stored": 0.6258859386339549,
+      "recomputed": 0.6258859386339549,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 21,
+      "stored": 0.6258713933767777,
+      "recomputed": 0.6258713933767777,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 22,
+      "stored": 0.6258155358305235,
+      "recomputed": 0.6258155358305235,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 23,
+      "stored": 0.6257510765435822,
+      "recomputed": 0.6257510765435822,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 24,
+      "stored": 0.6260307134098659,
+      "recomputed": 0.6260307134098659,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 25,
+      "stored": 0.626489325792108,
+      "recomputed": 0.6264893257921081,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 26,
+      "stored": 0.6260131038477411,
+      "recomputed": 0.6260131038477414,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 27,
+      "stored": 0.6259719625472597,
+      "recomputed": 0.6259719625472598,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 28,
+      "stored": 0.6258914724383975,
+      "recomputed": 0.6258914724383977,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 29,
+      "stored": 0.6258473229539796,
+      "recomputed": 0.6258473229539798,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 30,
+      "stored": 0.6317110367713952,
+      "recomputed": 0.6317110367713953,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 31,
+      "stored": 0.6303691172478714,
+      "recomputed": 0.6303691172478715,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 32,
+      "stored": 0.6307084210944937,
+      "recomputed": 0.6307084210944938,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 33,
+      "stored": 0.6297028305551262,
+      "recomputed": 0.6297028305551262,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 34,
+      "stored": 0.6266834183155078,
+      "recomputed": 0.6266834183155079,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0144",
+      "point": 35,
+      "stored": 0.6258980659398213,
+      "recomputed": 0.6258980659398214,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 0,
+      "stored": 0.639715708972906,
+      "recomputed": 0.6397157089729062,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 1,
+      "stored": 0.6391964466652831,
+      "recomputed": 0.6391964466652831,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 2,
+      "stored": 0.6387381640960463,
+      "recomputed": 0.6387381640960466,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 3,
+      "stored": 0.6376391329587606,
+      "recomputed": 0.6376391329587607,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 4,
+      "stored": 0.634357796157301,
+      "recomputed": 0.6343577961573013,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 5,
+      "stored": 0.6280996798346992,
+      "recomputed": 0.6280996798346994,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 6,
+      "stored": 0.6397803476174808,
+      "recomputed": 0.6397803476174808,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 7,
+      "stored": 0.6392468057408979,
+      "recomputed": 0.6392468057408979,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 8,
+      "stored": 0.6386109363440841,
+      "recomputed": 0.6386109363440842,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 9,
+      "stored": 0.6375713236236085,
+      "recomputed": 0.6375713236236087,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 10,
+      "stored": 0.6342807807295523,
+      "recomputed": 0.6342807807295525,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 11,
+      "stored": 0.6289092516465246,
+      "recomputed": 0.6289092516465247,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 12,
+      "stored": 0.6398154867423087,
+      "recomputed": 0.6398154867423089,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 13,
+      "stored": 0.6391914820897462,
+      "recomputed": 0.6391914820897462,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 14,
+      "stored": 0.6386054712593588,
+      "recomputed": 0.638605471259359,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 15,
+      "stored": 0.6376139760886492,
+      "recomputed": 0.6376139760886493,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 16,
+      "stored": 0.6339407429892479,
+      "recomputed": 0.6339407429892481,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 17,
+      "stored": 0.6288503484235834,
+      "recomputed": 0.6288503484235837,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 18,
+      "stored": 0.6397758528756273,
+      "recomputed": 0.6397758528756273,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 19,
+      "stored": 0.6392572551910757,
+      "recomputed": 0.6392572551910758,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 20,
+      "stored": 0.6387411326733341,
+      "recomputed": 0.6387411326733343,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 21,
+      "stored": 0.6374460095075356,
+      "recomputed": 0.6374460095075357,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 22,
+      "stored": 0.6343601138766861,
+      "recomputed": 0.6343601138766863,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 23,
+      "stored": 0.6289067806013452,
+      "recomputed": 0.6289067806013453,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 24,
+      "stored": 0.6397886976668868,
+      "recomputed": 0.6397886976668868,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 25,
+      "stored": 0.6391942412525349,
+      "recomputed": 0.6391942412525349,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 26,
+      "stored": 0.6385323549827008,
+      "recomputed": 0.6385323549827009,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 27,
+      "stored": 0.6376418044356159,
+      "recomputed": 0.637641804435616,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 28,
+      "stored": 0.6342944364275483,
+      "recomputed": 0.6342944364275486,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 29,
+      "stored": 0.6288988676635057,
+      "recomputed": 0.6288988676635057,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 30,
+      "stored": 0.6377218362905701,
+      "recomputed": 0.6377218362905702,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 31,
+      "stored": 0.6370140971383758,
+      "recomputed": 0.637014097138376,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 32,
+      "stored": 0.6362687742557036,
+      "recomputed": 0.6362687742557036,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 33,
+      "stored": 0.6350521350602486,
+      "recomputed": 0.6350521350602487,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 34,
+      "stored": 0.6315998504945959,
+      "recomputed": 0.631599850494596,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0180",
+      "point": 35,
+      "stored": 0.626285882544253,
+      "recomputed": 0.626285882544253,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 0,
+      "stored": 0.6382610780552624,
+      "recomputed": 0.6382610780552626,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 1,
+      "stored": 0.6377083422364409,
+      "recomputed": 0.637708342236441,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 2,
+      "stored": 0.6372125357680564,
+      "recomputed": 0.6372125357680567,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 3,
+      "stored": 0.6361209692783911,
+      "recomputed": 0.6361209692783912,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 4,
+      "stored": 0.6327130416225657,
+      "recomputed": 0.6327130416225659,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 5,
+      "stored": 0.627515180221365,
+      "recomputed": 0.6275151802213654,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 6,
+      "stored": 0.6386356135723805,
+      "recomputed": 0.6386356135723804,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 7,
+      "stored": 0.6378582794636778,
+      "recomputed": 0.6378582794636776,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 8,
+      "stored": 0.6373574952539225,
+      "recomputed": 0.6373574952539225,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 9,
+      "stored": 0.6362186339069805,
+      "recomputed": 0.6362186339069806,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 10,
+      "stored": 0.6331918222286589,
+      "recomputed": 0.6331918222286592,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 11,
+      "stored": 0.6278291647646714,
+      "recomputed": 0.6278291647646715,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 12,
+      "stored": 0.6390365016237416,
+      "recomputed": 0.6390365016237416,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 13,
+      "stored": 0.6385379702964293,
+      "recomputed": 0.6385379702964293,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 14,
+      "stored": 0.637981937008375,
+      "recomputed": 0.6379819370083751,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 15,
+      "stored": 0.6365917005758741,
+      "recomputed": 0.6365917005758741,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 16,
+      "stored": 0.6335568135817746,
+      "recomputed": 0.6335568135817747,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 17,
+      "stored": 0.6282522974091003,
+      "recomputed": 0.6282522974091005,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 18,
+      "stored": 0.6392414492482945,
+      "recomputed": 0.6392414492482945,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 19,
+      "stored": 0.6387684682444614,
+      "recomputed": 0.6387684682444614,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 20,
+      "stored": 0.6382664562583948,
+      "recomputed": 0.6382664562583948,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 21,
+      "stored": 0.6370480587531256,
+      "recomputed": 0.6370480587531258,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 22,
+      "stored": 0.6339164899768017,
+      "recomputed": 0.633916489976802,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 23,
+      "stored": 0.6284906575630549,
+      "recomputed": 0.628490657563055,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 24,
+      "stored": 0.6357707568286,
+      "recomputed": 0.6357707568286,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 25,
+      "stored": 0.6351845949953746,
+      "recomputed": 0.6351845949953746,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 26,
+      "stored": 0.6339875885681798,
+      "recomputed": 0.6339875885681798,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 27,
+      "stored": 0.6328128356421603,
+      "recomputed": 0.6328128356421601,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 28,
+      "stored": 0.6297028069725811,
+      "recomputed": 0.6297028069725812,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 29,
+      "stored": 0.6240545030091063,
+      "recomputed": 0.6240545030091063,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 30,
+      "stored": 0.6367982113371031,
+      "recomputed": 0.6367982113371033,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 31,
+      "stored": 0.636234943936773,
+      "recomputed": 0.6362349439367733,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 32,
+      "stored": 0.6356568033787566,
+      "recomputed": 0.6356568033787567,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 33,
+      "stored": 0.6346300658697573,
+      "recomputed": 0.6346300658697575,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 34,
+      "stored": 0.6314403166526287,
+      "recomputed": 0.631440316652629,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0216",
+      "point": 35,
+      "stored": 0.626128521323485,
+      "recomputed": 0.6261285213234851,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 0,
+      "stored": 0.637444917863729,
+      "recomputed": 0.6374449178637293,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 1,
+      "stored": 0.6366483456511454,
+      "recomputed": 0.6366483456511454,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 2,
+      "stored": 0.6361108669227855,
+      "recomputed": 0.6361108669227857,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 3,
+      "stored": 0.6349594892777985,
+      "recomputed": 0.6349594892777985,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 4,
+      "stored": 0.6315591669664751,
+      "recomputed": 0.6315591669664752,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 5,
+      "stored": 0.6267432295194622,
+      "recomputed": 0.6267432295194623,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 6,
+      "stored": 0.6381617592553102,
+      "recomputed": 0.6381617592553102,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 7,
+      "stored": 0.6374038848875552,
+      "recomputed": 0.6374038848875552,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 8,
+      "stored": 0.6372864851329454,
+      "recomputed": 0.6372864851329455,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 9,
+      "stored": 0.6358852625025526,
+      "recomputed": 0.6358852625025526,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 10,
+      "stored": 0.6329812586494843,
+      "recomputed": 0.6329812586494845,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 11,
+      "stored": 0.6275827977284997,
+      "recomputed": 0.6275827977284998,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 12,
+      "stored": 0.6387142760675624,
+      "recomputed": 0.6387142760675624,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 13,
+      "stored": 0.6383226912050547,
+      "recomputed": 0.6383226912050548,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 14,
+      "stored": 0.6375739821858442,
+      "recomputed": 0.6375739821858442,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 15,
+      "stored": 0.6363635798668602,
+      "recomputed": 0.6363635798668602,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 16,
+      "stored": 0.6329436632071516,
+      "recomputed": 0.6329436632071517,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 17,
+      "stored": 0.6279768866712748,
+      "recomputed": 0.6279768866712749,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 18,
+      "stored": 0.6303074690751996,
+      "recomputed": 0.6303074690751997,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 19,
+      "stored": 0.6295435814527346,
+      "recomputed": 0.6295435814527347,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 20,
+      "stored": 0.6291313890667698,
+      "recomputed": 0.6291313890667699,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 21,
+      "stored": 0.6272537024902811,
+      "recomputed": 0.6272537024902811,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 22,
+      "stored": 0.6245449413280124,
+      "recomputed": 0.6245449413280126,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 23,
+      "stored": 0.6236877835181238,
+      "recomputed": 0.6236877835181238,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 24,
+      "stored": 0.6325127758904878,
+      "recomputed": 0.632512775890488,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 25,
+      "stored": 0.6319936149677383,
+      "recomputed": 0.6319936149677384,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 26,
+      "stored": 0.6315506543500871,
+      "recomputed": 0.6315506543500873,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 27,
+      "stored": 0.6304088113660712,
+      "recomputed": 0.6304088113660713,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 28,
+      "stored": 0.6270588978113094,
+      "recomputed": 0.6270588978113096,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 29,
+      "stored": 0.6238944890635189,
+      "recomputed": 0.623894489063519,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 30,
+      "stored": 0.6339023317001078,
+      "recomputed": 0.633902331700108,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 31,
+      "stored": 0.633447746941376,
+      "recomputed": 0.6334477469413761,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 32,
+      "stored": 0.6329331059336382,
+      "recomputed": 0.6329331059336385,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 33,
+      "stored": 0.6318378233665842,
+      "recomputed": 0.6318378233665845,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 34,
+      "stored": 0.628802071713864,
+      "recomputed": 0.6288020717138643,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0252",
+      "point": 35,
+      "stored": 0.6241120414278036,
+      "recomputed": 0.6241120414278037,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 0,
+      "stored": 0.6358664309175531,
+      "recomputed": 0.6358664309175532,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 1,
+      "stored": 0.6351549986832423,
+      "recomputed": 0.6351549986832423,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 2,
+      "stored": 0.6350452521206758,
+      "recomputed": 0.6350452521206758,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 3,
+      "stored": 0.6336051659276695,
+      "recomputed": 0.6336051659276696,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 4,
+      "stored": 0.6309229185932368,
+      "recomputed": 0.630922918593237,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 5,
+      "stored": 0.6256520725118133,
+      "recomputed": 0.6256520725118133,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 6,
+      "stored": 0.6371931848135093,
+      "recomputed": 0.6371931848135093,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 7,
+      "stored": 0.6366223431069948,
+      "recomputed": 0.6366223431069948,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 8,
+      "stored": 0.6360553111673515,
+      "recomputed": 0.6360553111673516,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 9,
+      "stored": 0.6353220346605405,
+      "recomputed": 0.6353220346605407,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 10,
+      "stored": 0.6319028258268207,
+      "recomputed": 0.6319028258268209,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 11,
+      "stored": 0.6268218509789216,
+      "recomputed": 0.6268218509789216,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 12,
+      "stored": 0.6238562314506395,
+      "recomputed": 0.6238562314506395,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 13,
+      "stored": 0.6240241390326238,
+      "recomputed": 0.6240241390326238,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 14,
+      "stored": 0.6239547723094341,
+      "recomputed": 0.6239547723094343,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 15,
+      "stored": 0.6239774845685013,
+      "recomputed": 0.6239774845685016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 16,
+      "stored": 0.6239044427201168,
+      "recomputed": 0.623904442720117,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 17,
+      "stored": 0.6238551611715751,
+      "recomputed": 0.6238551611715754,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 18,
+      "stored": 0.625881025421819,
+      "recomputed": 0.625881025421819,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 19,
+      "stored": 0.6256698826066797,
+      "recomputed": 0.6256698826066797,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 20,
+      "stored": 0.6251355151863792,
+      "recomputed": 0.6251355151863793,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 21,
+      "stored": 0.6239638271777954,
+      "recomputed": 0.6239638271777955,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 22,
+      "stored": 0.6237314098911831,
+      "recomputed": 0.6237314098911833,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 23,
+      "stored": 0.6239765201070433,
+      "recomputed": 0.6239765201070433,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 24,
+      "stored": 0.6285315781127983,
+      "recomputed": 0.6285315781127983,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 25,
+      "stored": 0.6280299891436465,
+      "recomputed": 0.6280299891436465,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 26,
+      "stored": 0.627521635602599,
+      "recomputed": 0.6275216356025992,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 27,
+      "stored": 0.6258895987321536,
+      "recomputed": 0.6258895987321537,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 28,
+      "stored": 0.6240959436342026,
+      "recomputed": 0.6240959436342028,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 29,
+      "stored": 0.623801490570673,
+      "recomputed": 0.6238014905706731,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 30,
+      "stored": 0.6321225947044538,
+      "recomputed": 0.6321225947044539,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 31,
+      "stored": 0.6322142101531656,
+      "recomputed": 0.6322142101531657,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 32,
+      "stored": 0.6316953985983452,
+      "recomputed": 0.6316953985983454,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 33,
+      "stored": 0.6306707215099219,
+      "recomputed": 0.6306707215099221,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 34,
+      "stored": 0.6269459256637842,
+      "recomputed": 0.6269459256637844,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0288",
+      "point": 35,
+      "stored": 0.6240726489280238,
+      "recomputed": 0.6240726489280239,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 0,
+      "stored": 0.6347211729633739,
+      "recomputed": 0.6347211729633742,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 1,
+      "stored": 0.6347132290483465,
+      "recomputed": 0.6347132290483464,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 2,
+      "stored": 0.6341931788418156,
+      "recomputed": 0.6341931788418156,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 3,
+      "stored": 0.6329811184517053,
+      "recomputed": 0.6329811184517056,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 4,
+      "stored": 0.6300112308582853,
+      "recomputed": 0.6300112308582854,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 5,
+      "stored": 0.6246721546457339,
+      "recomputed": 0.624672154645734,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 6,
+      "stored": 0.6236932139812221,
+      "recomputed": 0.6236932139812222,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 7,
+      "stored": 0.6236803599735923,
+      "recomputed": 0.6236803599735924,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 8,
+      "stored": 0.6238248959340245,
+      "recomputed": 0.6238248959340245,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 9,
+      "stored": 0.6238125368440639,
+      "recomputed": 0.6238125368440641,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 10,
+      "stored": 0.623784214334481,
+      "recomputed": 0.6237842143344812,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 11,
+      "stored": 0.6236955777638982,
+      "recomputed": 0.6236955777638982,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 12,
+      "stored": 0.6237488803204814,
+      "recomputed": 0.6237488803204814,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 13,
+      "stored": 0.6237224555850684,
+      "recomputed": 0.6237224555850683,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 14,
+      "stored": 0.6239332254115139,
+      "recomputed": 0.6239332254115137,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 15,
+      "stored": 0.623755797069591,
+      "recomputed": 0.6237557970695911,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 16,
+      "stored": 0.6238720998536049,
+      "recomputed": 0.6238720998536049,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 17,
+      "stored": 0.623738728775141,
+      "recomputed": 0.6237387287751411,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 18,
+      "stored": 0.6235373174680461,
+      "recomputed": 0.623537317468046,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 19,
+      "stored": 0.6238849060391212,
+      "recomputed": 0.6238849060391212,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 20,
+      "stored": 0.6239859498721746,
+      "recomputed": 0.6239859498721746,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 21,
+      "stored": 0.6238921347886358,
+      "recomputed": 0.6238921347886358,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 22,
+      "stored": 0.623798676765367,
+      "recomputed": 0.623798676765367,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 23,
+      "stored": 0.6238655719695942,
+      "recomputed": 0.6238655719695942,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 24,
+      "stored": 0.6255039216263072,
+      "recomputed": 0.6255039216263073,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 25,
+      "stored": 0.6246866983749557,
+      "recomputed": 0.6246866983749558,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 26,
+      "stored": 0.6252050910956046,
+      "recomputed": 0.6252050910956048,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 27,
+      "stored": 0.6241540090754656,
+      "recomputed": 0.6241540090754658,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 28,
+      "stored": 0.6239050139730464,
+      "recomputed": 0.6239050139730467,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 29,
+      "stored": 0.6239572699183662,
+      "recomputed": 0.6239572699183664,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 30,
+      "stored": 0.6301869445620311,
+      "recomputed": 0.6301869445620312,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 31,
+      "stored": 0.6296460436424178,
+      "recomputed": 0.6296460436424179,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 32,
+      "stored": 0.6292025457156264,
+      "recomputed": 0.6292025457156266,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 33,
+      "stored": 0.6288722466712913,
+      "recomputed": 0.6288722466712914,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 34,
+      "stored": 0.6258203238564748,
+      "recomputed": 0.625820323856475,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0324",
+      "point": 35,
+      "stored": 0.6238012356899856,
+      "recomputed": 0.6238012356899857,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 0,
+      "stored": 0.6389420573471724,
+      "recomputed": 0.6389420573471725,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 1,
+      "stored": 0.6383603950579788,
+      "recomputed": 0.6383603950579788,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 2,
+      "stored": 0.6377766192127887,
+      "recomputed": 0.6377766192127887,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 3,
+      "stored": 0.6366131746519172,
+      "recomputed": 0.6366131746519172,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 4,
+      "stored": 0.6331204289694755,
+      "recomputed": 0.6331204289694756,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 5,
+      "stored": 0.6272993366080867,
+      "recomputed": 0.6272993366080868,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 6,
+      "stored": 0.639054499462779,
+      "recomputed": 0.6390544994627791,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 7,
+      "stored": 0.6385062445809555,
+      "recomputed": 0.6385062445809554,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 8,
+      "stored": 0.6379639066910254,
+      "recomputed": 0.6379639066910254,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 9,
+      "stored": 0.636874011240192,
+      "recomputed": 0.636874011240192,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 10,
+      "stored": 0.633601139040551,
+      "recomputed": 0.6336011390405514,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 11,
+      "stored": 0.6281480980106515,
+      "recomputed": 0.6281480980106515,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 12,
+      "stored": 0.6390547024419853,
+      "recomputed": 0.6390547024419853,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 13,
+      "stored": 0.6383602956695661,
+      "recomputed": 0.6383602956695661,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 14,
+      "stored": 0.6379641223795085,
+      "recomputed": 0.6379641223795087,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 15,
+      "stored": 0.6368739331911709,
+      "recomputed": 0.636873933191171,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 16,
+      "stored": 0.6331147983328516,
+      "recomputed": 0.6331147983328517,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 17,
+      "stored": 0.6281444157946223,
+      "recomputed": 0.6281444157946224,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 18,
+      "stored": 0.6389424924826048,
+      "recomputed": 0.6389424924826048,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 19,
+      "stored": 0.6385092866333761,
+      "recomputed": 0.6385092866333761,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 20,
+      "stored": 0.6379512180520407,
+      "recomputed": 0.6379512180520408,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 21,
+      "stored": 0.6368632509347337,
+      "recomputed": 0.6368632509347338,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 22,
+      "stored": 0.6336026133278656,
+      "recomputed": 0.6336026133278658,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 23,
+      "stored": 0.6281310975714517,
+      "recomputed": 0.6281310975714517,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 24,
+      "stored": 0.6389425630109897,
+      "recomputed": 0.6389425630109898,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 25,
+      "stored": 0.6385072217390722,
+      "recomputed": 0.6385072217390722,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 26,
+      "stored": 0.6377781985089948,
+      "recomputed": 0.6377781985089948,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 27,
+      "stored": 0.6366138469073703,
+      "recomputed": 0.6366138469073704,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 28,
+      "stored": 0.633602360538252,
+      "recomputed": 0.6336023605382519,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 29,
+      "stored": 0.6281130568166071,
+      "recomputed": 0.6281130568166072,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 30,
+      "stored": 0.6364808327570511,
+      "recomputed": 0.6364808327570513,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 31,
+      "stored": 0.6362196269689289,
+      "recomputed": 0.6362196269689289,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 32,
+      "stored": 0.6356115314807007,
+      "recomputed": 0.6356115314807008,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 33,
+      "stored": 0.6343747750543853,
+      "recomputed": 0.6343747750543854,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 34,
+      "stored": 0.6307799305481696,
+      "recomputed": 0.6307799305481697,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0360",
+      "point": 35,
+      "stored": 0.6255237803752047,
+      "recomputed": 0.6255237803752048,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 0,
+      "stored": 0.6374168243054122,
+      "recomputed": 0.6374168243054124,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 1,
+      "stored": 0.6369666971508694,
+      "recomputed": 0.6369666971508695,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 2,
+      "stored": 0.6361742607392376,
+      "recomputed": 0.6361742607392378,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 3,
+      "stored": 0.6353236268737794,
+      "recomputed": 0.6353236268737795,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 4,
+      "stored": 0.6317063188715126,
+      "recomputed": 0.6317063188715129,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 5,
+      "stored": 0.6267560553078786,
+      "recomputed": 0.6267560553078786,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 6,
+      "stored": 0.637832751064827,
+      "recomputed": 0.637832751064827,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 7,
+      "stored": 0.6371065399139,
+      "recomputed": 0.6371065399139,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 8,
+      "stored": 0.6364116311027064,
+      "recomputed": 0.6364116311027064,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 9,
+      "stored": 0.6350450320721799,
+      "recomputed": 0.6350450320721799,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 10,
+      "stored": 0.6324595766082837,
+      "recomputed": 0.6324595766082839,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 11,
+      "stored": 0.6270687505713275,
+      "recomputed": 0.6270687505713277,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 12,
+      "stored": 0.638111216828245,
+      "recomputed": 0.638111216828245,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 13,
+      "stored": 0.6375095124438259,
+      "recomputed": 0.6375095124438258,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 14,
+      "stored": 0.6371730725973757,
+      "recomputed": 0.6371730725973757,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 15,
+      "stored": 0.636153469377629,
+      "recomputed": 0.636153469377629,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 16,
+      "stored": 0.6328752156313813,
+      "recomputed": 0.6328752156313813,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 17,
+      "stored": 0.6265553310953043,
+      "recomputed": 0.6265553310953043,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 18,
+      "stored": 0.6385824224579859,
+      "recomputed": 0.6385824224579857,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 19,
+      "stored": 0.6378266905956504,
+      "recomputed": 0.6378266905956506,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 20,
+      "stored": 0.6372570313393041,
+      "recomputed": 0.637257031339304,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 21,
+      "stored": 0.6362387036920419,
+      "recomputed": 0.6362387036920418,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 22,
+      "stored": 0.6330994143251439,
+      "recomputed": 0.6330994143251439,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 23,
+      "stored": 0.6277185835834744,
+      "recomputed": 0.6277185835834744,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 24,
+      "stored": 0.6348864823036273,
+      "recomputed": 0.6348864823036272,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 25,
+      "stored": 0.6342915474631577,
+      "recomputed": 0.6342915474631577,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 26,
+      "stored": 0.633689399750557,
+      "recomputed": 0.633689399750557,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 27,
+      "stored": 0.6324932737585542,
+      "recomputed": 0.6324932737585544,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 28,
+      "stored": 0.6285361447834819,
+      "recomputed": 0.6285361447834819,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 29,
+      "stored": 0.6230063648708549,
+      "recomputed": 0.6230063648708548,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 30,
+      "stored": 0.6359886193989416,
+      "recomputed": 0.6359886193989417,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 31,
+      "stored": 0.6354547829364907,
+      "recomputed": 0.6354547829364907,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 32,
+      "stored": 0.6349211304721986,
+      "recomputed": 0.6349211304721987,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 33,
+      "stored": 0.633826736024047,
+      "recomputed": 0.6338267360240472,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 34,
+      "stored": 0.6306833603859514,
+      "recomputed": 0.6306833603859517,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0396",
+      "point": 35,
+      "stored": 0.6253290228230377,
+      "recomputed": 0.6253290228230377,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 0,
+      "stored": 0.6364724861340052,
+      "recomputed": 0.6364724861340052,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 1,
+      "stored": 0.636135284909381,
+      "recomputed": 0.636135284909381,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 2,
+      "stored": 0.6355959794361886,
+      "recomputed": 0.6355959794361888,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 3,
+      "stored": 0.6345205385057024,
+      "recomputed": 0.6345205385057024,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 4,
+      "stored": 0.631335580602932,
+      "recomputed": 0.631335580602932,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 5,
+      "stored": 0.626003418380978,
+      "recomputed": 0.626003418380978,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 6,
+      "stored": 0.6373548225581291,
+      "recomputed": 0.6373548225581291,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 7,
+      "stored": 0.6370524183200026,
+      "recomputed": 0.6370524183200025,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 8,
+      "stored": 0.6364854467548048,
+      "recomputed": 0.6364854467548049,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 9,
+      "stored": 0.6349287577753044,
+      "recomputed": 0.6349287577753044,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 10,
+      "stored": 0.6321901760453654,
+      "recomputed": 0.6321901760453654,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 11,
+      "stored": 0.6258555211757331,
+      "recomputed": 0.625855521175733,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 12,
+      "stored": 0.6378948507328841,
+      "recomputed": 0.6378948507328841,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 13,
+      "stored": 0.6375610121420479,
+      "recomputed": 0.6375610121420479,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 14,
+      "stored": 0.6367019423251237,
+      "recomputed": 0.6367019423251237,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 15,
+      "stored": 0.6354369699713991,
+      "recomputed": 0.6354369699713991,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 16,
+      "stored": 0.6327079114299894,
+      "recomputed": 0.6327079114299896,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 17,
+      "stored": 0.6273057452031688,
+      "recomputed": 0.627305745203169,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 18,
+      "stored": 0.6294248228717125,
+      "recomputed": 0.6294248228717125,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 19,
+      "stored": 0.6288526050078569,
+      "recomputed": 0.6288526050078569,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 20,
+      "stored": 0.6282739900441885,
+      "recomputed": 0.6282739900441886,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 21,
+      "stored": 0.627135589996482,
+      "recomputed": 0.6271355899964821,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 22,
+      "stored": 0.6237020901160768,
+      "recomputed": 0.6237020901160769,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 23,
+      "stored": 0.6218357844988958,
+      "recomputed": 0.6218357844988958,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 24,
+      "stored": 0.6318832388191054,
+      "recomputed": 0.6318832388191055,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 25,
+      "stored": 0.6311802759377064,
+      "recomputed": 0.6311802759377065,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 26,
+      "stored": 0.6306355037425856,
+      "recomputed": 0.6306355037425857,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 27,
+      "stored": 0.6295372065299694,
+      "recomputed": 0.6295372065299696,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 28,
+      "stored": 0.6262635518805826,
+      "recomputed": 0.6262635518805828,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 29,
+      "stored": 0.6222086316703741,
+      "recomputed": 0.6222086316703741,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 30,
+      "stored": 0.6331999328482683,
+      "recomputed": 0.6331999328482684,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 31,
+      "stored": 0.6326826992822883,
+      "recomputed": 0.6326826992822883,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 32,
+      "stored": 0.6321796067796384,
+      "recomputed": 0.6321796067796386,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 33,
+      "stored": 0.6311403764274093,
+      "recomputed": 0.6311403764274095,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 34,
+      "stored": 0.6280501950401436,
+      "recomputed": 0.6280501950401438,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0432",
+      "point": 35,
+      "stored": 0.6219436513712269,
+      "recomputed": 0.621943651371227,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 0,
+      "stored": 0.6354275823252358,
+      "recomputed": 0.6354275823252358,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 1,
+      "stored": 0.6347565676021591,
+      "recomputed": 0.6347565676021591,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 2,
+      "stored": 0.634384455729607,
+      "recomputed": 0.6343844557296072,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 3,
+      "stored": 0.6333286157691442,
+      "recomputed": 0.6333286157691443,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 4,
+      "stored": 0.630167171867089,
+      "recomputed": 0.6301671718670891,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 5,
+      "stored": 0.6248963857064267,
+      "recomputed": 0.6248963857064267,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 6,
+      "stored": 0.6367238701997979,
+      "recomputed": 0.6367238701997979,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 7,
+      "stored": 0.6357913301962024,
+      "recomputed": 0.6357913301962026,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 8,
+      "stored": 0.6356514471434773,
+      "recomputed": 0.6356514471434773,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 9,
+      "stored": 0.6345797074453006,
+      "recomputed": 0.6345797074453007,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 10,
+      "stored": 0.6306666692189827,
+      "recomputed": 0.630666669218983,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 11,
+      "stored": 0.6260521154344275,
+      "recomputed": 0.6260521154344276,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 12,
+      "stored": 0.6221279108302611,
+      "recomputed": 0.6221279108302611,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 13,
+      "stored": 0.622143790275268,
+      "recomputed": 0.622143790275268,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 14,
+      "stored": 0.622168090028125,
+      "recomputed": 0.6221680900281252,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 15,
+      "stored": 0.6221068682898102,
+      "recomputed": 0.6221068682898105,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 16,
+      "stored": 0.6220915622791839,
+      "recomputed": 0.622091562279184,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 17,
+      "stored": 0.6219931616780807,
+      "recomputed": 0.6219931616780809,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 18,
+      "stored": 0.625420850070421,
+      "recomputed": 0.6254208500704211,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 19,
+      "stored": 0.6248615114185445,
+      "recomputed": 0.6248615114185444,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 20,
+      "stored": 0.6243168527469247,
+      "recomputed": 0.6243168527469249,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 21,
+      "stored": 0.6230192054122136,
+      "recomputed": 0.6230192054122137,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 22,
+      "stored": 0.6221687909554435,
+      "recomputed": 0.6221687909554436,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 23,
+      "stored": 0.6220987645975872,
+      "recomputed": 0.6220987645975871,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 24,
+      "stored": 0.6277568139975084,
+      "recomputed": 0.6277568139975085,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 25,
+      "stored": 0.6271725060671859,
+      "recomputed": 0.6271725060671858,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 26,
+      "stored": 0.6267506822504896,
+      "recomputed": 0.6267506822504898,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 27,
+      "stored": 0.625790010715201,
+      "recomputed": 0.6257900107152012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 28,
+      "stored": 0.6226421452600889,
+      "recomputed": 0.622642145260089,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 29,
+      "stored": 0.6220032930933233,
+      "recomputed": 0.6220032930933234,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 30,
+      "stored": 0.6309082344528059,
+      "recomputed": 0.6309082344528059,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 31,
+      "stored": 0.6314341466179576,
+      "recomputed": 0.6314341466179577,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 32,
+      "stored": 0.6309353544185268,
+      "recomputed": 0.6309353544185269,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 33,
+      "stored": 0.6299198809430726,
+      "recomputed": 0.6299198809430727,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 34,
+      "stored": 0.6268616470176047,
+      "recomputed": 0.6268616470176048,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0468",
+      "point": 35,
+      "stored": 0.6221997873080531,
+      "recomputed": 0.6221997873080531,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 0,
+      "stored": 0.6344530348471751,
+      "recomputed": 0.6344530348471751,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 1,
+      "stored": 0.6333239985563965,
+      "recomputed": 0.6333239985563968,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 2,
+      "stored": 0.6327662969710786,
+      "recomputed": 0.6327662969710788,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 3,
+      "stored": 0.6316525255374323,
+      "recomputed": 0.6316525255374325,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 4,
+      "stored": 0.629232321286396,
+      "recomputed": 0.6292323212863961,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 5,
+      "stored": 0.6240067835561054,
+      "recomputed": 0.6240067835561054,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 6,
+      "stored": 0.6219958874251087,
+      "recomputed": 0.6219958874251088,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 7,
+      "stored": 0.6216672016289986,
+      "recomputed": 0.6216672016289986,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 8,
+      "stored": 0.6219835256291706,
+      "recomputed": 0.6219835256291706,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 9,
+      "stored": 0.621934240103023,
+      "recomputed": 0.6219342401030232,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 10,
+      "stored": 0.6216173091227903,
+      "recomputed": 0.6216173091227907,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 11,
+      "stored": 0.6218207911805869,
+      "recomputed": 0.6218207911805871,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 12,
+      "stored": 0.6217322024344796,
+      "recomputed": 0.6217322024344795,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 13,
+      "stored": 0.6220526058266871,
+      "recomputed": 0.6220526058266869,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 14,
+      "stored": 0.6219863857149956,
+      "recomputed": 0.6219863857149956,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 15,
+      "stored": 0.6217341022897696,
+      "recomputed": 0.6217341022897696,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 16,
+      "stored": 0.6220057407461351,
+      "recomputed": 0.6220057407461351,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 17,
+      "stored": 0.6217938871448423,
+      "recomputed": 0.6217938871448423,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 18,
+      "stored": 0.6221740554192052,
+      "recomputed": 0.6221740554192051,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 19,
+      "stored": 0.6220940248983011,
+      "recomputed": 0.622094024898301,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 20,
+      "stored": 0.6221226937246679,
+      "recomputed": 0.6221226937246678,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 21,
+      "stored": 0.6219715398355525,
+      "recomputed": 0.6219715398355525,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 22,
+      "stored": 0.6220152623914172,
+      "recomputed": 0.6220152623914172,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 23,
+      "stored": 0.621821451419719,
+      "recomputed": 0.6218214514197189,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 24,
+      "stored": 0.6253838381261245,
+      "recomputed": 0.6253838381261246,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 25,
+      "stored": 0.6249035413264681,
+      "recomputed": 0.6249035413264681,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 26,
+      "stored": 0.6233659040860879,
+      "recomputed": 0.6233659040860879,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 27,
+      "stored": 0.6234769512344209,
+      "recomputed": 0.623476951234421,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 28,
+      "stored": 0.622133397030471,
+      "recomputed": 0.622133397030471,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 29,
+      "stored": 0.6219843592353502,
+      "recomputed": 0.6219843592353504,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 30,
+      "stored": 0.6300756036303643,
+      "recomputed": 0.6300756036303643,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 31,
+      "stored": 0.6295325798261268,
+      "recomputed": 0.6295325798261269,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 32,
+      "stored": 0.6290732657849489,
+      "recomputed": 0.6290732657849492,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 33,
+      "stored": 0.6280695098102101,
+      "recomputed": 0.6280695098102101,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 34,
+      "stored": 0.6250776524765613,
+      "recomputed": 0.6250776524765614,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0504",
+      "point": 35,
+      "stored": 0.6221414216893328,
+      "recomputed": 0.6221414216893331,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 0,
+      "stored": 0.6370411199999819,
+      "recomputed": 0.6370411199999818,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 1,
+      "stored": 0.6366774014286112,
+      "recomputed": 0.6366774014286112,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 2,
+      "stored": 0.6363835364377426,
+      "recomputed": 0.6363835364377426,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 3,
+      "stored": 0.6352968351338687,
+      "recomputed": 0.6352968351338688,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 4,
+      "stored": 0.6320366900539447,
+      "recomputed": 0.6320366900539447,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 5,
+      "stored": 0.6266032158923951,
+      "recomputed": 0.626603215892395,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 6,
+      "stored": 0.6374702193898871,
+      "recomputed": 0.637470219389887,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 7,
+      "stored": 0.6369268826974823,
+      "recomputed": 0.6369268826974823,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 8,
+      "stored": 0.6363835356101093,
+      "recomputed": 0.6363835356101094,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 9,
+      "stored": 0.6352934418121781,
+      "recomputed": 0.635293441812178,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 10,
+      "stored": 0.6314728959535053,
+      "recomputed": 0.6314728959535052,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 11,
+      "stored": 0.6266032147543481,
+      "recomputed": 0.6266032147543481,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 12,
+      "stored": 0.6372556770156927,
+      "recomputed": 0.6372556770156927,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 13,
+      "stored": 0.6366774015971557,
+      "recomputed": 0.6366774015971556,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 14,
+      "stored": 0.6360991226887301,
+      "recomputed": 0.6360991226887301,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 15,
+      "stored": 0.6352968351008598,
+      "recomputed": 0.6352968351008597,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 16,
+      "stored": 0.631472886748917,
+      "recomputed": 0.6314728867489172,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 17,
+      "stored": 0.6266032159551204,
+      "recomputed": 0.6266032159551204,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 18,
+      "stored": 0.6374702373865977,
+      "recomputed": 0.6374702373865976,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 19,
+      "stored": 0.636926886168723,
+      "recomputed": 0.636926886168723,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 20,
+      "stored": 0.6360991230720052,
+      "recomputed": 0.6360991230720053,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 21,
+      "stored": 0.6352968333717446,
+      "recomputed": 0.6352968333717447,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 22,
+      "stored": 0.6320365636489391,
+      "recomputed": 0.6320365636489393,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 23,
+      "stored": 0.6266032126378835,
+      "recomputed": 0.6266032126378835,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 24,
+      "stored": 0.637255648801802,
+      "recomputed": 0.637255648801802,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 25,
+      "stored": 0.6366774015394127,
+      "recomputed": 0.6366774015394127,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 26,
+      "stored": 0.636383537564964,
+      "recomputed": 0.6363835375649641,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 27,
+      "stored": 0.634942566391524,
+      "recomputed": 0.634942566391524,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 28,
+      "stored": 0.6320367279914245,
+      "recomputed": 0.6320367279914246,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 29,
+      "stored": 0.6256900664037335,
+      "recomputed": 0.6256900664037334,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 30,
+      "stored": 0.6350398549905965,
+      "recomputed": 0.6350398549905966,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 31,
+      "stored": 0.6344363948922918,
+      "recomputed": 0.6344363948922918,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 32,
+      "stored": 0.6338334479002465,
+      "recomputed": 0.6338334479002466,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 33,
+      "stored": 0.6326263637681553,
+      "recomputed": 0.6326263637681555,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 34,
+      "stored": 0.6292620249455778,
+      "recomputed": 0.6292620249455779,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0540",
+      "point": 35,
+      "stored": 0.6239745491499584,
+      "recomputed": 0.6239745491499584,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 0,
+      "stored": 0.6359229345456898,
+      "recomputed": 0.6359229345456898,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 1,
+      "stored": 0.635231120587511,
+      "recomputed": 0.635231120587511,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 2,
+      "stored": 0.6348464647514732,
+      "recomputed": 0.6348464647514733,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 3,
+      "stored": 0.6337804820000394,
+      "recomputed": 0.6337804820000394,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 4,
+      "stored": 0.6305648202064915,
+      "recomputed": 0.6305648202064915,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 5,
+      "stored": 0.6252104019663953,
+      "recomputed": 0.6252104019663955,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 6,
+      "stored": 0.6362700866212946,
+      "recomputed": 0.6362700866212944,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 7,
+      "stored": 0.6354416969541268,
+      "recomputed": 0.6354416969541268,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 8,
+      "stored": 0.6351917600389876,
+      "recomputed": 0.6351917600389875,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 9,
+      "stored": 0.6338220973129894,
+      "recomputed": 0.6338220973129893,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 10,
+      "stored": 0.6308988496639014,
+      "recomputed": 0.6308988496639014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 11,
+      "stored": 0.6255152687748409,
+      "recomputed": 0.6255152687748408,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 12,
+      "stored": 0.6367325912702676,
+      "recomputed": 0.6367325912702675,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 13,
+      "stored": 0.6361946106708722,
+      "recomputed": 0.636194610670872,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 14,
+      "stored": 0.6356566845868746,
+      "recomputed": 0.6356566845868746,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 15,
+      "stored": 0.6345354865312748,
+      "recomputed": 0.6345354865312747,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 16,
+      "stored": 0.6312322253611347,
+      "recomputed": 0.6312322253611345,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 17,
+      "stored": 0.624973633075894,
+      "recomputed": 0.624973633075894,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 18,
+      "stored": 0.6369806230706714,
+      "recomputed": 0.6369806230706714,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 19,
+      "stored": 0.6361467477184979,
+      "recomputed": 0.6361467477184979,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 20,
+      "stored": 0.6359147337463986,
+      "recomputed": 0.6359147337463986,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 21,
+      "stored": 0.6347218664270629,
+      "recomputed": 0.6347218664270629,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 22,
+      "stored": 0.6308003031012566,
+      "recomputed": 0.6308003031012567,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 23,
+      "stored": 0.6261406382256578,
+      "recomputed": 0.6261406382256578,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 24,
+      "stored": 0.6331013303168824,
+      "recomputed": 0.6331013303168823,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 25,
+      "stored": 0.6325079119038732,
+      "recomputed": 0.6325079119038731,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 26,
+      "stored": 0.6319142229174035,
+      "recomputed": 0.6319142229174033,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 27,
+      "stored": 0.6307268737065836,
+      "recomputed": 0.6307268737065834,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 28,
+      "stored": 0.6271656840615853,
+      "recomputed": 0.6271656840615853,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 29,
+      "stored": 0.6214554869727932,
+      "recomputed": 0.6214554869727931,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 30,
+      "stored": 0.6343126126384099,
+      "recomputed": 0.6343126126384098,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 31,
+      "stored": 0.6337461583712556,
+      "recomputed": 0.6337461583712556,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 32,
+      "stored": 0.6331822614895121,
+      "recomputed": 0.6331822614895121,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 33,
+      "stored": 0.6322903218545103,
+      "recomputed": 0.6322903218545103,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 34,
+      "stored": 0.6291222025658156,
+      "recomputed": 0.6291222025658157,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0576",
+      "point": 35,
+      "stored": 0.6238330912894204,
+      "recomputed": 0.6238330912894205,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 0,
+      "stored": 0.6350905327988973,
+      "recomputed": 0.6350905327988972,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 1,
+      "stored": 0.6345584197065889,
+      "recomputed": 0.6345584197065888,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 2,
+      "stored": 0.6340255293344621,
+      "recomputed": 0.6340255293344622,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 3,
+      "stored": 0.6329629740911569,
+      "recomputed": 0.6329629740911569,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 4,
+      "stored": 0.6297762560314634,
+      "recomputed": 0.6297762560314635,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 5,
+      "stored": 0.6244612374992851,
+      "recomputed": 0.6244612374992852,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 6,
+      "stored": 0.6360046268302427,
+      "recomputed": 0.6360046268302425,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 7,
+      "stored": 0.6353406824795198,
+      "recomputed": 0.6353406824795196,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 8,
+      "stored": 0.634536830088027,
+      "recomputed": 0.6345368300880269,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 9,
+      "stored": 0.6338635626833322,
+      "recomputed": 0.6338635626833322,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 10,
+      "stored": 0.6305900280468306,
+      "recomputed": 0.6305900280468306,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 11,
+      "stored": 0.6252429809309764,
+      "recomputed": 0.6252429809309764,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 12,
+      "stored": 0.6362110398467424,
+      "recomputed": 0.6362110398467424,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 13,
+      "stored": 0.6359855276870806,
+      "recomputed": 0.6359855276870805,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 14,
+      "stored": 0.6354489509811574,
+      "recomputed": 0.6354489509811574,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 15,
+      "stored": 0.6339189581381315,
+      "recomputed": 0.6339189581381316,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 16,
+      "stored": 0.6311397108302599,
+      "recomputed": 0.6311397108302599,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 17,
+      "stored": 0.6257538121754403,
+      "recomputed": 0.6257538121754405,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 18,
+      "stored": 0.6276346379252817,
+      "recomputed": 0.6276346379252817,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 19,
+      "stored": 0.6270683060158839,
+      "recomputed": 0.6270683060158841,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 20,
+      "stored": 0.626501973889821,
+      "recomputed": 0.6265019738898211,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 21,
+      "stored": 0.6253693136387255,
+      "recomputed": 0.6253693136387254,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 22,
+      "stored": 0.6219713819289812,
+      "recomputed": 0.6219713819289812,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 23,
+      "stored": 0.6184238941839537,
+      "recomputed": 0.6184238941839535,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 24,
+      "stored": 0.6300555920811242,
+      "recomputed": 0.6300555920811242,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 25,
+      "stored": 0.6295215233628,
+      "recomputed": 0.6295215233628,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 26,
+      "stored": 0.6289873243806028,
+      "recomputed": 0.6289873243806028,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 27,
+      "stored": 0.6279692404174981,
+      "recomputed": 0.6279692404174982,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 28,
+      "stored": 0.6249341409472302,
+      "recomputed": 0.6249341409472302,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 29,
+      "stored": 0.6198781345742788,
+      "recomputed": 0.6198781345742786,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 30,
+      "stored": 0.6316344101115474,
+      "recomputed": 0.6316344101115474,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 31,
+      "stored": 0.6306465424542799,
+      "recomputed": 0.6306465424542799,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 32,
+      "stored": 0.63013654304059,
+      "recomputed": 0.6301365430405901,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 33,
+      "stored": 0.6290313929005708,
+      "recomputed": 0.6290313929005709,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 34,
+      "stored": 0.6264944885382417,
+      "recomputed": 0.6264944885382417,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0612",
+      "point": 35,
+      "stored": 0.6213534901384568,
+      "recomputed": 0.621353490138457,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 0,
+      "stored": 0.6338451043841291,
+      "recomputed": 0.633845104384129,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 1,
+      "stored": 0.63332957987307,
+      "recomputed": 0.6333295798730701,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 2,
+      "stored": 0.6328042646773564,
+      "recomputed": 0.6328042646773565,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 3,
+      "stored": 0.6311303988940318,
+      "recomputed": 0.6311303988940318,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 4,
+      "stored": 0.6285736792551563,
+      "recomputed": 0.6285736792551564,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 5,
+      "stored": 0.6233495284315866,
+      "recomputed": 0.6233495284315865,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 6,
+      "stored": 0.6346753826144185,
+      "recomputed": 0.6346753826144184,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 7,
+      "stored": 0.6341099281410346,
+      "recomputed": 0.6341099281410345,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 8,
+      "stored": 0.6340651171644861,
+      "recomputed": 0.6340651171644862,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 9,
+      "stored": 0.6330014970455943,
+      "recomputed": 0.6330014970455944,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 10,
+      "stored": 0.6298118104271452,
+      "recomputed": 0.6298118104271453,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 11,
+      "stored": 0.6244952886504321,
+      "recomputed": 0.6244952886504321,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 12,
+      "stored": 0.619544619839328,
+      "recomputed": 0.6195446198393278,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 13,
+      "stored": 0.6190185003682769,
+      "recomputed": 0.6190185003682768,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 14,
+      "stored": 0.6184923774348068,
+      "recomputed": 0.6184923774348067,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 15,
+      "stored": 0.6184663762196771,
+      "recomputed": 0.618466376219677,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 16,
+      "stored": 0.618428986971973,
+      "recomputed": 0.6184289869719731,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 17,
+      "stored": 0.6182682341380967,
+      "recomputed": 0.6182682341380966,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 18,
+      "stored": 0.6237087370062196,
+      "recomputed": 0.6237087370062195,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 19,
+      "stored": 0.6231621967235605,
+      "recomputed": 0.6231621967235605,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 20,
+      "stored": 0.6224060036530368,
+      "recomputed": 0.6224060036530369,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 21,
+      "stored": 0.621384634513904,
+      "recomputed": 0.621384634513904,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 22,
+      "stored": 0.6185160174642922,
+      "recomputed": 0.6185160174642923,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 23,
+      "stored": 0.6182690009290702,
+      "recomputed": 0.6182690009290702,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 24,
+      "stored": 0.6261856462868116,
+      "recomputed": 0.6261856462868116,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 25,
+      "stored": 0.6257003242735861,
+      "recomputed": 0.6257003242735861,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 26,
+      "stored": 0.6252052308897176,
+      "recomputed": 0.6252052308897176,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 27,
+      "stored": 0.6234887806969585,
+      "recomputed": 0.6234887806969585,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 28,
+      "stored": 0.6213134604296969,
+      "recomputed": 0.6213134604296969,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 29,
+      "stored": 0.6183388567046054,
+      "recomputed": 0.6183388567046053,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 30,
+      "stored": 0.6303739965719195,
+      "recomputed": 0.6303739965719195,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 31,
+      "stored": 0.6298457717526422,
+      "recomputed": 0.6298457717526422,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 32,
+      "stored": 0.6285745772724034,
+      "recomputed": 0.6285745772724033,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 33,
+      "stored": 0.628292830714263,
+      "recomputed": 0.6282928307142631,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 34,
+      "stored": 0.6252960566693884,
+      "recomputed": 0.6252960566693886,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0648",
+      "point": 35,
+      "stored": 0.6202159199830084,
+      "recomputed": 0.6202159199830084,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 0,
+      "stored": 0.6321954776861511,
+      "recomputed": 0.632195477686151,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 1,
+      "stored": 0.6323240104187114,
+      "recomputed": 0.6323240104187114,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 2,
+      "stored": 0.63180401923927,
+      "recomputed": 0.6318040192392701,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 3,
+      "stored": 0.6307630059777574,
+      "recomputed": 0.6307630059777574,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 4,
+      "stored": 0.6276412590206977,
+      "recomputed": 0.6276412590206977,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 5,
+      "stored": 0.6211358348754292,
+      "recomputed": 0.6211358348754294,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 6,
+      "stored": 0.6177372415361492,
+      "recomputed": 0.6177372415361492,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 7,
+      "stored": 0.618257772658238,
+      "recomputed": 0.618257772658238,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 8,
+      "stored": 0.6182994121498965,
+      "recomputed": 0.6182994121498966,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 9,
+      "stored": 0.618279974114238,
+      "recomputed": 0.6182799741142381,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 10,
+      "stored": 0.6176332095047036,
+      "recomputed": 0.6176332095047038,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 11,
+      "stored": 0.6181561559979638,
+      "recomputed": 0.6181561559979638,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 12,
+      "stored": 0.6178043680144528,
+      "recomputed": 0.6178043680144526,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 13,
+      "stored": 0.6183850099051997,
+      "recomputed": 0.6183850099051996,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 14,
+      "stored": 0.6183268755780131,
+      "recomputed": 0.6183268755780129,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 15,
+      "stored": 0.6177842350456594,
+      "recomputed": 0.6177842350456593,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 16,
+      "stored": 0.6182546763332573,
+      "recomputed": 0.6182546763332573,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 17,
+      "stored": 0.6176621984561691,
+      "recomputed": 0.6176621984561691,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 18,
+      "stored": 0.6183996444060341,
+      "recomputed": 0.618399644406034,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 19,
+      "stored": 0.6184290244172519,
+      "recomputed": 0.6184290244172518,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 20,
+      "stored": 0.6184553868647047,
+      "recomputed": 0.6184553868647046,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 21,
+      "stored": 0.6184014247205714,
+      "recomputed": 0.6184014247205712,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 22,
+      "stored": 0.6183067908415882,
+      "recomputed": 0.618306790841588,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 23,
+      "stored": 0.6183073042239835,
+      "recomputed": 0.6183073042239835,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 24,
+      "stored": 0.6227454898057097,
+      "recomputed": 0.6227454898057097,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 25,
+      "stored": 0.6222396537770516,
+      "recomputed": 0.6222396537770516,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 26,
+      "stored": 0.6228482028318632,
+      "recomputed": 0.6228482028318633,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 27,
+      "stored": 0.6218984554114625,
+      "recomputed": 0.6218984554114626,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 28,
+      "stored": 0.6190451128260368,
+      "recomputed": 0.6190451128260368,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 29,
+      "stored": 0.6183623171397323,
+      "recomputed": 0.6183623171397324,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 30,
+      "stored": 0.6275139826732552,
+      "recomputed": 0.6275139826732552,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 31,
+      "stored": 0.6269599774841592,
+      "recomputed": 0.6269599774841592,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 32,
+      "stored": 0.6264523576470942,
+      "recomputed": 0.6264523576470942,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 33,
+      "stored": 0.6264490843039988,
+      "recomputed": 0.6264490843039989,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 34,
+      "stored": 0.6234581081412749,
+      "recomputed": 0.6234581081412749,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0684",
+      "point": 35,
+      "stored": 0.6184317667305348,
+      "recomputed": 0.6184317667305348,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 0,
+      "stored": 0.634261839992992,
+      "recomputed": 0.634261839992992,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 1,
+      "stored": 0.6333002156000005,
+      "recomputed": 0.6333002156000004,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 2,
+      "stored": 0.6327300512000011,
+      "recomputed": 0.6327300512000013,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 3,
+      "stored": 0.6315897224000014,
+      "recomputed": 0.6315897224000014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 4,
+      "stored": 0.6288712480000009,
+      "recomputed": 0.6288712480000009,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 5,
+      "stored": 0.6234806556836006,
+      "recomputed": 0.6234806556836006,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 6,
+      "stored": 0.6338703800000007,
+      "recomputed": 0.6338703800000007,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 7,
+      "stored": 0.6333002156000017,
+      "recomputed": 0.6333002156000016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 8,
+      "stored": 0.633183721437693,
+      "recomputed": 0.6331837214376929,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 9,
+      "stored": 0.6321056032000008,
+      "recomputed": 0.6321056032000008,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 10,
+      "stored": 0.6288712479999997,
+      "recomputed": 0.6288712479999998,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 11,
+      "stored": 0.6234806560000009,
+      "recomputed": 0.623480656000001,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 12,
+      "stored": 0.6342618400000013,
+      "recomputed": 0.6342618400000012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 13,
+      "stored": 0.6333002156000012,
+      "recomputed": 0.6333002156000012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 14,
+      "stored": 0.6327300512000019,
+      "recomputed": 0.6327300512000018,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 15,
+      "stored": 0.6321055994389817,
+      "recomputed": 0.6321055994389819,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 16,
+      "stored": 0.6288712479999957,
+      "recomputed": 0.6288712479999958,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 17,
+      "stored": 0.6234806560000017,
+      "recomputed": 0.6234806560000017,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 18,
+      "stored": 0.6338703800000014,
+      "recomputed": 0.6338703800000012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 19,
+      "stored": 0.6337227807999998,
+      "recomputed": 0.6337227807999997,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 20,
+      "stored": 0.6331837216000011,
+      "recomputed": 0.6331837216000011,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 21,
+      "stored": 0.6321056022068637,
+      "recomputed": 0.6321056022068638,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 22,
+      "stored": 0.6281687360000014,
+      "recomputed": 0.6281687360000014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 23,
+      "stored": 0.6234806559999828,
+      "recomputed": 0.6234806559999828,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 24,
+      "stored": 0.6342618400000014,
+      "recomputed": 0.6342618400000015,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 25,
+      "stored": 0.6333002155999958,
+      "recomputed": 0.6333002155999958,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 26,
+      "stored": 0.6331837215999765,
+      "recomputed": 0.6331837215999765,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 27,
+      "stored": 0.6321056031999955,
+      "recomputed": 0.6321056031999956,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 28,
+      "stored": 0.6288712383428317,
+      "recomputed": 0.6288712383428319,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 29,
+      "stored": 0.6234806560000007,
+      "recomputed": 0.6234806560000007,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 30,
+      "stored": 0.6314724092960127,
+      "recomputed": 0.6314724092960129,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 31,
+      "stored": 0.6308881038307999,
+      "recomputed": 0.6308881038307999,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 32,
+      "stored": 0.6302849654463676,
+      "recomputed": 0.6302849654463676,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 33,
+      "stored": 0.6292362371916873,
+      "recomputed": 0.6292362371916875,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 34,
+      "stored": 0.6260899560063873,
+      "recomputed": 0.6260899560063874,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0720",
+      "point": 35,
+      "stored": 0.6202485666663953,
+      "recomputed": 0.6202485666663955,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 0,
+      "stored": 0.6327189085145251,
+      "recomputed": 0.6327189085145252,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 1,
+      "stored": 0.6321866914561574,
+      "recomputed": 0.6321866914561572,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 2,
+      "stored": 0.631271226752149,
+      "recomputed": 0.6312712267521492,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 3,
+      "stored": 0.6305935299388881,
+      "recomputed": 0.6305935299388882,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 4,
+      "stored": 0.6274054281465427,
+      "recomputed": 0.6274054281465429,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 5,
+      "stored": 0.622092056752012,
+      "recomputed": 0.6220920567520121,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 6,
+      "stored": 0.6326152402129546,
+      "recomputed": 0.6326152402129546,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 7,
+      "stored": 0.632087417817629,
+      "recomputed": 0.632087417817629,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 8,
+      "stored": 0.6320051248112802,
+      "recomputed": 0.6320051248112802,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 9,
+      "stored": 0.6303804865973403,
+      "recomputed": 0.6303804865973404,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 10,
+      "stored": 0.627740436911343,
+      "recomputed": 0.6277404369113431,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 11,
+      "stored": 0.6223895617800279,
+      "recomputed": 0.6223895617800278,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 12,
+      "stored": 0.6330825347147322,
+      "recomputed": 0.6330825347147322,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 13,
+      "stored": 0.6329922916385821,
+      "recomputed": 0.632992291638582,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 14,
+      "stored": 0.6324427974813054,
+      "recomputed": 0.6324427974813055,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 15,
+      "stored": 0.6313210196691383,
+      "recomputed": 0.6313210196691383,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 16,
+      "stored": 0.6281585299338812,
+      "recomputed": 0.6281585299338812,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 17,
+      "stored": 0.6227299663553404,
+      "recomputed": 0.6227299663553405,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 18,
+      "stored": 0.6337846844382851,
+      "recomputed": 0.6337846844382852,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 19,
+      "stored": 0.6332472058926948,
+      "recomputed": 0.6332472058926948,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 20,
+      "stored": 0.6327088956073437,
+      "recomputed": 0.6327088956073439,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 21,
+      "stored": 0.6313448681934604,
+      "recomputed": 0.6313448681934603,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 22,
+      "stored": 0.6284180864614866,
+      "recomputed": 0.6284180864614868,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 23,
+      "stored": 0.6230474123466531,
+      "recomputed": 0.623047412346653,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 24,
+      "stored": 0.6295436328910688,
+      "recomputed": 0.6295436328910687,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 25,
+      "stored": 0.6289620096499118,
+      "recomputed": 0.6289620096499118,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 26,
+      "stored": 0.6283803884823624,
+      "recomputed": 0.6283803884823624,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 27,
+      "stored": 0.6272171457375197,
+      "recomputed": 0.6272171457375195,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 28,
+      "stored": 0.6237274237253922,
+      "recomputed": 0.6237274237253924,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 29,
+      "stored": 0.6183204289062427,
+      "recomputed": 0.6183204289062426,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 30,
+      "stored": 0.6309492362788837,
+      "recomputed": 0.6309492362788838,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 31,
+      "stored": 0.6306787346766087,
+      "recomputed": 0.630678734676609,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 32,
+      "stored": 0.6301546973747787,
+      "recomputed": 0.6301546973747789,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 33,
+      "stored": 0.6287263438325692,
+      "recomputed": 0.6287263438325692,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 34,
+      "stored": 0.625964765504987,
+      "recomputed": 0.6259647655049871,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0756",
+      "point": 35,
+      "stored": 0.6207267235888514,
+      "recomputed": 0.6207267235888514,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 0,
+      "stored": 0.6318930127392143,
+      "recomputed": 0.6318930127392143,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 1,
+      "stored": 0.6313684877431446,
+      "recomputed": 0.6313684877431445,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 2,
+      "stored": 0.6308413599572213,
+      "recomputed": 0.6308413599572216,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 3,
+      "stored": 0.6297875507858224,
+      "recomputed": 0.6297875507858223,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 4,
+      "stored": 0.6258596111298277,
+      "recomputed": 0.6258596111298279,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 5,
+      "stored": 0.6213514850451916,
+      "recomputed": 0.6213514850451917,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 6,
+      "stored": 0.6324509077954386,
+      "recomputed": 0.6324509077954384,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 7,
+      "stored": 0.6322699284526344,
+      "recomputed": 0.6322699284526343,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 8,
+      "stored": 0.631738626958712,
+      "recomputed": 0.631738626958712,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 9,
+      "stored": 0.630057871045972,
+      "recomputed": 0.6300578710459719,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 10,
+      "stored": 0.6274841167152689,
+      "recomputed": 0.6274841167152689,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 11,
+      "stored": 0.6221668680826731,
+      "recomputed": 0.6221668680826731,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 12,
+      "stored": 0.6328292570016969,
+      "recomputed": 0.6328292570016969,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 13,
+      "stored": 0.6327754314757504,
+      "recomputed": 0.6327754314757504,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 14,
+      "stored": 0.631699360161235,
+      "recomputed": 0.631699360161235,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 15,
+      "stored": 0.6311714824187468,
+      "recomputed": 0.6311714824187469,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 16,
+      "stored": 0.6271797508194985,
+      "recomputed": 0.6271797508194987,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 17,
+      "stored": 0.6226236976886284,
+      "recomputed": 0.6226236976886284,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 18,
+      "stored": 0.6240855978705994,
+      "recomputed": 0.6240855978705995,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 19,
+      "stored": 0.6235311529589773,
+      "recomputed": 0.6235311529589773,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 20,
+      "stored": 0.6225135830181814,
+      "recomputed": 0.6225135830181814,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 21,
+      "stored": 0.6218678267308538,
+      "recomputed": 0.6218678267308538,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 22,
+      "stored": 0.618541213208265,
+      "recomputed": 0.6185412132082653,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 23,
+      "stored": 0.6129969734832952,
+      "recomputed": 0.6129969734832952,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 24,
+      "stored": 0.626808035217193,
+      "recomputed": 0.6268080352171931,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 25,
+      "stored": 0.6263061895361997,
+      "recomputed": 0.6263061895361994,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 26,
+      "stored": 0.6256660953551947,
+      "recomputed": 0.6256660953551948,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 27,
+      "stored": 0.6247994632187275,
+      "recomputed": 0.6247994632187275,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 28,
+      "stored": 0.6213903092022534,
+      "recomputed": 0.6213903092022536,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 29,
+      "stored": 0.6167721763694592,
+      "recomputed": 0.6167721763694592,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 30,
+      "stored": 0.6279181087913872,
+      "recomputed": 0.6279181087913872,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 31,
+      "stored": 0.6279505484157512,
+      "recomputed": 0.6279505484157512,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 32,
+      "stored": 0.6274365195314826,
+      "recomputed": 0.6274365195314826,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 33,
+      "stored": 0.6264189726732077,
+      "recomputed": 0.6264189726732078,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 34,
+      "stored": 0.6233571123521349,
+      "recomputed": 0.6233571123521351,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0792",
+      "point": 35,
+      "stored": 0.6182578074233291,
+      "recomputed": 0.6182578074233294,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 0,
+      "stored": 0.6306530873963329,
+      "recomputed": 0.6306530873963327,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 1,
+      "stored": 0.6301320665157328,
+      "recomputed": 0.6301320665157326,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 2,
+      "stored": 0.6296109643455987,
+      "recomputed": 0.6296109643455987,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 3,
+      "stored": 0.6285689898594025,
+      "recomputed": 0.6285689898594025,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 4,
+      "stored": 0.6254429506787794,
+      "recomputed": 0.6254429506787796,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 5,
+      "stored": 0.6202327742729723,
+      "recomputed": 0.6202327742729723,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 6,
+      "stored": 0.6319003102594474,
+      "recomputed": 0.6319003102594474,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 7,
+      "stored": 0.6307399975654029,
+      "recomputed": 0.6307399975654029,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 8,
+      "stored": 0.6308458007037527,
+      "recomputed": 0.6308458007037528,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 9,
+      "stored": 0.6297912753922656,
+      "recomputed": 0.6297912753922659,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 10,
+      "stored": 0.6266277941190975,
+      "recomputed": 0.6266277941190976,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 11,
+      "stored": 0.621355274825077,
+      "recomputed": 0.6213552748250771,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 12,
+      "stored": 0.6160133918193036,
+      "recomputed": 0.6160133918193034,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 13,
+      "stored": 0.6154990846711446,
+      "recomputed": 0.6154990846711446,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 14,
+      "stored": 0.6149847814783972,
+      "recomputed": 0.6149847814783971,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 15,
+      "stored": 0.6139561869881904,
+      "recomputed": 0.6139561869881904,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 16,
+      "stored": 0.6112043833638582,
+      "recomputed": 0.6112043833638583,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 17,
+      "stored": 0.6111249932158322,
+      "recomputed": 0.6111249932158322,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 18,
+      "stored": 0.6203105775114848,
+      "recomputed": 0.6203105775114848,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 19,
+      "stored": 0.6197751430804426,
+      "recomputed": 0.6197751430804427,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 20,
+      "stored": 0.6192397090818312,
+      "recomputed": 0.6192397090818313,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 21,
+      "stored": 0.6181688423595155,
+      "recomputed": 0.6181688423595155,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 22,
+      "stored": 0.6153043749430834,
+      "recomputed": 0.6153043749430834,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 23,
+      "stored": 0.6112280454294479,
+      "recomputed": 0.6112280454294476,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 24,
+      "stored": 0.6223112396073704,
+      "recomputed": 0.6223112396073704,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 25,
+      "stored": 0.621799650704753,
+      "recomputed": 0.621799650704753,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 26,
+      "stored": 0.6220494373468302,
+      "recomputed": 0.6220494373468303,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 27,
+      "stored": 0.6202235537193663,
+      "recomputed": 0.6202235537193665,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 28,
+      "stored": 0.6181823980551733,
+      "recomputed": 0.6181823980551735,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 29,
+      "stored": 0.6133638422804025,
+      "recomputed": 0.6133638422804025,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 30,
+      "stored": 0.6271764125093731,
+      "recomputed": 0.627176412509373,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 31,
+      "stored": 0.6266729225251447,
+      "recomputed": 0.6266729225251446,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 32,
+      "stored": 0.6261690315273953,
+      "recomputed": 0.6261690315273954,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 33,
+      "stored": 0.6251618099549869,
+      "recomputed": 0.625161809954987,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 34,
+      "stored": 0.6221402133279208,
+      "recomputed": 0.6221402133279209,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0828",
+      "point": 35,
+      "stored": 0.6171039049644752,
+      "recomputed": 0.6171039049644753,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 0,
+      "stored": 0.6288195981050373,
+      "recomputed": 0.6288195981050373,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 1,
+      "stored": 0.6290797073824371,
+      "recomputed": 0.6290797073824371,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 2,
+      "stored": 0.6285645359089682,
+      "recomputed": 0.6285645359089682,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 3,
+      "stored": 0.6275326250561235,
+      "recomputed": 0.6275326250561236,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 4,
+      "stored": 0.6233704944160111,
+      "recomputed": 0.6233704944160112,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 5,
+      "stored": 0.6192813988155079,
+      "recomputed": 0.6192813988155079,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 6,
+      "stored": 0.6111491194440954,
+      "recomputed": 0.6111491194440954,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 7,
+      "stored": 0.6110621980531827,
+      "recomputed": 0.6110621980531828,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 8,
+      "stored": 0.6111159323642747,
+      "recomputed": 0.6111159323642747,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 9,
+      "stored": 0.611068363623791,
+      "recomputed": 0.6110683636237911,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 10,
+      "stored": 0.6110664602426638,
+      "recomputed": 0.6110664602426639,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 11,
+      "stored": 0.6109948636887199,
+      "recomputed": 0.6109948636887201,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 12,
+      "stored": 0.6110551590029593,
+      "recomputed": 0.6110551590029593,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 13,
+      "stored": 0.6111796639491665,
+      "recomputed": 0.6111796639491662,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 14,
+      "stored": 0.611185426766869,
+      "recomputed": 0.611185426766869,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 15,
+      "stored": 0.6111371221232631,
+      "recomputed": 0.6111371221232631,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 16,
+      "stored": 0.6100172439429796,
+      "recomputed": 0.6100172439429796,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 17,
+      "stored": 0.6110674031574789,
+      "recomputed": 0.611067403157479,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 18,
+      "stored": 0.613171832997567,
+      "recomputed": 0.6131718329975668,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 19,
+      "stored": 0.6127223590139568,
+      "recomputed": 0.6127223590139566,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 20,
+      "stored": 0.6122901171970911,
+      "recomputed": 0.6122901171970909,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 21,
+      "stored": 0.6114328424027053,
+      "recomputed": 0.6114328424027051,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 22,
+      "stored": 0.6111459708150405,
+      "recomputed": 0.6111459708150406,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 23,
+      "stored": 0.611057337415587,
+      "recomputed": 0.611057337415587,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 24,
+      "stored": 0.62060266163905,
+      "recomputed": 0.6206026616390501,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 25,
+      "stored": 0.6201322557157662,
+      "recomputed": 0.6201322557157662,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 26,
+      "stored": 0.6196614686770043,
+      "recomputed": 0.6196614686770046,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 27,
+      "stored": 0.6187199720696042,
+      "recomputed": 0.6187199720696043,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 28,
+      "stored": 0.6158940495856143,
+      "recomputed": 0.6158940495856144,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 29,
+      "stored": 0.6112161261970759,
+      "recomputed": 0.6112161261970759,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 30,
+      "stored": 0.6251526547203845,
+      "recomputed": 0.6251526547203844,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 31,
+      "stored": 0.6246582620001961,
+      "recomputed": 0.6246582620001961,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 32,
+      "stored": 0.6241637321489677,
+      "recomputed": 0.6241637321489678,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 33,
+      "stored": 0.6220436581728475,
+      "recomputed": 0.6220436581728475,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 34,
+      "stored": 0.6202182248942665,
+      "recomputed": 0.6202182248942666,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0864",
+      "point": 35,
+      "stored": 0.6152831497615583,
+      "recomputed": 0.6152831497615584,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 0,
+      "stored": 0.6277184400000011,
+      "recomputed": 0.6277184400000011,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 1,
+      "stored": 0.6271900978000008,
+      "recomputed": 0.6271900978000007,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 2,
+      "stored": 0.6259692092000015,
+      "recomputed": 0.6259692092000015,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 3,
+      "stored": 0.6256050711999841,
+      "recomputed": 0.6256050711999841,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 4,
+      "stored": 0.6215477260000013,
+      "recomputed": 0.6215477260000015,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 5,
+      "stored": 0.6171515960000017,
+      "recomputed": 0.6171515960000018,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 6,
+      "stored": 0.6277184400000014,
+      "recomputed": 0.6277184400000014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 7,
+      "stored": 0.6271900978000016,
+      "recomputed": 0.6271900978000016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 8,
+      "stored": 0.6259692092000015,
+      "recomputed": 0.6259692092000014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 9,
+      "stored": 0.6256050712000016,
+      "recomputed": 0.6256050712000016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 10,
+      "stored": 0.6215477260000017,
+      "recomputed": 0.6215477260000019,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 11,
+      "stored": 0.6171515960000011,
+      "recomputed": 0.6171515960000011,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 12,
+      "stored": 0.6270745800000008,
+      "recomputed": 0.6270745800000008,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 13,
+      "stored": 0.6271900978000016,
+      "recomputed": 0.6271900978000016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 14,
+      "stored": 0.6259692092000019,
+      "recomputed": 0.6259692092000019,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 15,
+      "stored": 0.6248638384000016,
+      "recomputed": 0.6248638384000016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 16,
+      "stored": 0.6224350180000008,
+      "recomputed": 0.622435018000001,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 17,
+      "stored": 0.6171515960000012,
+      "recomputed": 0.6171515960000012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 18,
+      "stored": 0.6277184400000011,
+      "recomputed": 0.627718440000001,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 19,
+      "stored": 0.6265218946000017,
+      "recomputed": 0.6265218946000017,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 20,
+      "stored": 0.6266617528217302,
+      "recomputed": 0.6266617528217304,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 21,
+      "stored": 0.6256050712000016,
+      "recomputed": 0.6256050712000019,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 22,
+      "stored": 0.6224350180000016,
+      "recomputed": 0.6224350180000016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 23,
+      "stored": 0.6160208720000016,
+      "recomputed": 0.6160208720000016,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 24,
+      "stored": 0.6270745800000018,
+      "recomputed": 0.6270745800000018,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 25,
+      "stored": 0.6265218946000013,
+      "recomputed": 0.6265218946000013,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 26,
+      "stored": 0.6259692092000014,
+      "recomputed": 0.6259692092000014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 27,
+      "stored": 0.6248638384000014,
+      "recomputed": 0.6248638384000014,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 28,
+      "stored": 0.6224350180000013,
+      "recomputed": 0.6224350180000013,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 29,
+      "stored": 0.6160208720000016,
+      "recomputed": 0.6160208720000017,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 30,
+      "stored": 0.6247978512824053,
+      "recomputed": 0.6247978512824053,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 31,
+      "stored": 0.6242840551780431,
+      "recomputed": 0.6242840551780432,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 32,
+      "stored": 0.6237703595222609,
+      "recomputed": 0.623770359522261,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 33,
+      "stored": 0.6227427972337679,
+      "recomputed": 0.622742797233768,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 34,
+      "stored": 0.6196604336129163,
+      "recomputed": 0.6196604336129166,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0900",
+      "point": 35,
+      "stored": 0.6138139140342249,
+      "recomputed": 0.6138139140342251,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 0,
+      "stored": 0.6256314695287299,
+      "recomputed": 0.6256314695287299,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 1,
+      "stored": 0.6256722481603556,
+      "recomputed": 0.6256722481603558,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 2,
+      "stored": 0.625151576594423,
+      "recomputed": 0.6251515765944232,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 3,
+      "stored": 0.624110135746045,
+      "recomputed": 0.6241101357460452,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 4,
+      "stored": 0.6209857832435166,
+      "recomputed": 0.6209857832435168,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 5,
+      "stored": 0.6157787092490677,
+      "recomputed": 0.6157787092490679,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 6,
+      "stored": 0.6258752092946336,
+      "recomputed": 0.6258752092946335,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 7,
+      "stored": 0.6260213189049452,
+      "recomputed": 0.6260213189049451,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 8,
+      "stored": 0.6254864404925331,
+      "recomputed": 0.6254864404925329,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 9,
+      "stored": 0.6244563394493947,
+      "recomputed": 0.6244563394493947,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 10,
+      "stored": 0.6204128039008525,
+      "recomputed": 0.6204128039008525,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 11,
+      "stored": 0.6160698893594614,
+      "recomputed": 0.6160698893594613,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 12,
+      "stored": 0.62630803221678,
+      "recomputed": 0.6263080322167799,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 13,
+      "stored": 0.6257469086983987,
+      "recomputed": 0.6257469086983987,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 14,
+      "stored": 0.6251330238724191,
+      "recomputed": 0.6251330238724191,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 15,
+      "stored": 0.6248936785180095,
+      "recomputed": 0.6248936785180094,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 16,
+      "stored": 0.6217273025085914,
+      "recomputed": 0.6217273025085914,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 17,
+      "stored": 0.6164931356993462,
+      "recomputed": 0.6164931356993462,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 18,
+      "stored": 0.6265328035801359,
+      "recomputed": 0.6265328035801359,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 19,
+      "stored": 0.6260085409151079,
+      "recomputed": 0.6260085409151079,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 20,
+      "stored": 0.6261811103630495,
+      "recomputed": 0.6261811103630495,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 21,
+      "stored": 0.6243570653339503,
+      "recomputed": 0.6243570653339502,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 22,
+      "stored": 0.621682845370303,
+      "recomputed": 0.6216828453703033,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 23,
+      "stored": 0.6164334911816496,
+      "recomputed": 0.6164334911816498,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 24,
+      "stored": 0.6225275695195918,
+      "recomputed": 0.6225275695195917,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 25,
+      "stored": 0.6219700362303557,
+      "recomputed": 0.6219700362303557,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 26,
+      "stored": 0.6214125016421558,
+      "recomputed": 0.6214125016421558,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 27,
+      "stored": 0.6202974329661368,
+      "recomputed": 0.6202974329661368,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 28,
+      "stored": 0.6169763500041663,
+      "recomputed": 0.6169763500041663,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 29,
+      "stored": 0.6120040948446602,
+      "recomputed": 0.6120040948446601,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 30,
+      "stored": 0.6246931862225472,
+      "recomputed": 0.6246931862225473,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 31,
+      "stored": 0.6236714437873851,
+      "recomputed": 0.6236714437873854,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 32,
+      "stored": 0.6236667250769244,
+      "recomputed": 0.6236667250769246,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 33,
+      "stored": 0.6226401677509321,
+      "recomputed": 0.6226401677509321,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 34,
+      "stored": 0.6195610342479514,
+      "recomputed": 0.6195610342479516,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0936",
+      "point": 35,
+      "stored": 0.6144286625607382,
+      "recomputed": 0.6144286625607384,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 0,
+      "stored": 0.6253874031303887,
+      "recomputed": 0.6253874031303885,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 1,
+      "stored": 0.6248720993156576,
+      "recomputed": 0.6248720993156577,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 2,
+      "stored": 0.6243574136846599,
+      "recomputed": 0.6243574136846601,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 3,
+      "stored": 0.622550853247753,
+      "recomputed": 0.622550853247753,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 4,
+      "stored": 0.6193066004810917,
+      "recomputed": 0.6193066004810919,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 5,
+      "stored": 0.6150581711362835,
+      "recomputed": 0.6150581711362835,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 6,
+      "stored": 0.6262726350043465,
+      "recomputed": 0.6262726350043464,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 7,
+      "stored": 0.6256993074781871,
+      "recomputed": 0.6256993074781869,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 8,
+      "stored": 0.6252304919180247,
+      "recomputed": 0.6252304919180247,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 9,
+      "stored": 0.623368388673545,
+      "recomputed": 0.6233683886735449,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 10,
+      "stored": 0.6210422648149297,
+      "recomputed": 0.6210422648149297,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 11,
+      "stored": 0.6158504845542784,
+      "recomputed": 0.6158504845542784,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 12,
+      "stored": 0.626046392931962,
+      "recomputed": 0.6260463929319618,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 13,
+      "stored": 0.6254988519026676,
+      "recomputed": 0.6254988519026676,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 14,
+      "stored": 0.6257121534691518,
+      "recomputed": 0.6257121534691519,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 15,
+      "stored": 0.6238561996233409,
+      "recomputed": 0.6238561996233408,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 16,
+      "stored": 0.6205709546267766,
+      "recomputed": 0.6205709546267767,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 17,
+      "stored": 0.6162886973704601,
+      "recomputed": 0.6162886973704602,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 18,
+      "stored": 0.617119696752079,
+      "recomputed": 0.6171196967520791,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 19,
+      "stored": 0.6165891141657474,
+      "recomputed": 0.6165891141657474,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 20,
+      "stored": 0.6147043368530248,
+      "recomputed": 0.6147043368530248,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 21,
+      "stored": 0.6149973727759201,
+      "recomputed": 0.6149973727759203,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 22,
+      "stored": 0.6118139187638011,
+      "recomputed": 0.6118139187638012,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 23,
+      "stored": 0.6065082479021809,
+      "recomputed": 0.6065082479021809,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 24,
+      "stored": 0.6200757704154374,
+      "recomputed": 0.6200757704154376,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 25,
+      "stored": 0.6198518079480965,
+      "recomputed": 0.6198518079480965,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 26,
+      "stored": 0.6193595619978185,
+      "recomputed": 0.6193595619978185,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 27,
+      "stored": 0.6183765784159394,
+      "recomputed": 0.6183765784159395,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 28,
+      "stored": 0.6148976312804163,
+      "recomputed": 0.6148976312804163,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 29,
+      "stored": 0.6105140156462413,
+      "recomputed": 0.6105140156462413,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 30,
+      "stored": 0.6220071496674056,
+      "recomputed": 0.6220071496674056,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 31,
+      "stored": 0.6215076191376558,
+      "recomputed": 0.6215076191376558,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 32,
+      "stored": 0.6202329912964165,
+      "recomputed": 0.6202329912964167,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 33,
+      "stored": 0.6200082552175343,
+      "recomputed": 0.6200082552175346,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 34,
+      "stored": 0.6170091584390991,
+      "recomputed": 0.6170091584390992,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-0972",
+      "point": 35,
+      "stored": 0.612012399786953,
+      "recomputed": 0.6120123997869531,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 0,
+      "stored": 0.6241432730131465,
+      "recomputed": 0.6241432730131464,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 1,
+      "stored": 0.623595026705901,
+      "recomputed": 0.623595026705901,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 2,
+      "stored": 0.6231224619595482,
+      "recomputed": 0.6231224619595483,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 3,
+      "stored": 0.622099042579086,
+      "recomputed": 0.622099042579086,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 4,
+      "stored": 0.6190386999903241,
+      "recomputed": 0.6190386999903243,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 5,
+      "stored": 0.6139340735818328,
+      "recomputed": 0.613934073581833,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 6,
+      "stored": 0.6253386294667307,
+      "recomputed": 0.6253386294667307,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 7,
+      "stored": 0.6239908075864805,
+      "recomputed": 0.6239908075864806,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 8,
+      "stored": 0.624305801679405,
+      "recomputed": 0.6243058016794052,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 9,
+      "stored": 0.6232729111913636,
+      "recomputed": 0.6232729111913637,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 10,
+      "stored": 0.6201742461395796,
+      "recomputed": 0.6201742461395798,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 11,
+      "stored": 0.6150097064438855,
+      "recomputed": 0.6150097064438858,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 12,
+      "stored": 0.6091334454091404,
+      "recomputed": 0.6091334454091404,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 13,
+      "stored": 0.6086426080375913,
+      "recomputed": 0.6086426080375913,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 14,
+      "stored": 0.608151773602706,
+      "recomputed": 0.6081517736027059,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 15,
+      "stored": 0.6071701135620051,
+      "recomputed": 0.6071701135620052,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 16,
+      "stored": 0.6042252044194099,
+      "recomputed": 0.6042252044194101,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 17,
+      "stored": 0.5993172614767657,
+      "recomputed": 0.5993172614767659,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 18,
+      "stored": 0.6136308315757288,
+      "recomputed": 0.6136308315757291,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 19,
+      "stored": 0.613117786837305,
+      "recomputed": 0.613117786837305,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 20,
+      "stored": 0.6126514437140229,
+      "recomputed": 0.6126514437140229,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 21,
+      "stored": 0.6116550180997463,
+      "recomputed": 0.6116550180997463,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 22,
+      "stored": 0.6089943467320278,
+      "recomputed": 0.6089943467320276,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 23,
+      "stored": 0.6044186424173703,
+      "recomputed": 0.6044186424173704,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 24,
+      "stored": 0.615799707530647,
+      "recomputed": 0.615799707530647,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 25,
+      "stored": 0.6161637840763887,
+      "recomputed": 0.6161637840763885,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 26,
+      "stored": 0.615689722891279,
+      "recomputed": 0.615689722891279,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 27,
+      "stored": 0.6147441252186057,
+      "recomputed": 0.6147441252186058,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 28,
+      "stored": 0.6119083002916195,
+      "recomputed": 0.6119083002916196,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 29,
+      "stored": 0.607178511591448,
+      "recomputed": 0.607178511591448,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 30,
+      "stored": 0.6197046901734187,
+      "recomputed": 0.6197046901734187,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 31,
+      "stored": 0.6202032003881345,
+      "recomputed": 0.6202032003881344,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 32,
+      "stored": 0.6197096208181403,
+      "recomputed": 0.6197096208181404,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 33,
+      "stored": 0.6187232919995425,
+      "recomputed": 0.6187232919995423,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 34,
+      "stored": 0.6157642568264907,
+      "recomputed": 0.6157642568264908,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1008",
+      "point": 35,
+      "stored": 0.6108319639149896,
+      "recomputed": 0.6108319639149897,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 0,
+      "stored": 0.6220736900038557,
+      "recomputed": 0.6220736900038555,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 1,
+      "stored": 0.6225105888498899,
+      "recomputed": 0.6225105888498899,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 2,
+      "stored": 0.622005764293758,
+      "recomputed": 0.6220057642937582,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 3,
+      "stored": 0.6209960373807174,
+      "recomputed": 0.6209960373807175,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 4,
+      "stored": 0.6179668800408065,
+      "recomputed": 0.6179668800408066,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 5,
+      "stored": 0.6129184011711002,
+      "recomputed": 0.6129184011711002,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 6,
+      "stored": 0.597371905008661,
+      "recomputed": 0.597371905008661,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 7,
+      "stored": 0.5973930689343576,
+      "recomputed": 0.5973930689343577,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 8,
+      "stored": 0.5973802933887312,
+      "recomputed": 0.5973802933887311,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 9,
+      "stored": 0.5973635144000355,
+      "recomputed": 0.5973635144000358,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 10,
+      "stored": 0.5973256510682482,
+      "recomputed": 0.5973256510682485,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 11,
+      "stored": 0.5972219988133864,
+      "recomputed": 0.5972219988133864,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 12,
+      "stored": 0.6024740732309112,
+      "recomputed": 0.6024740732309111,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 13,
+      "stored": 0.6020168308104592,
+      "recomputed": 0.602016830810459,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 14,
+      "stored": 0.6015595893242541,
+      "recomputed": 0.601559589324254,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 15,
+      "stored": 0.6006451091714358,
+      "recomputed": 0.6006451091714358,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 16,
+      "stored": 0.5979016915902582,
+      "recomputed": 0.5979016915902582,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 17,
+      "stored": 0.5972723285528521,
+      "recomputed": 0.597272328552852,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 18,
+      "stored": 0.6068441026352157,
+      "recomputed": 0.6068441026352155,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 19,
+      "stored": 0.6064240179544709,
+      "recomputed": 0.6064240179544708,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 20,
+      "stored": 0.6059944413866103,
+      "recomputed": 0.6059944413866103,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 21,
+      "stored": 0.6051377107147666,
+      "recomputed": 0.6051377107147666,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 22,
+      "stored": 0.6026098741167354,
+      "recomputed": 0.6026098741167355,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 23,
+      "stored": 0.5983692476864081,
+      "recomputed": 0.598369247686408,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 24,
+      "stored": 0.6141708936233657,
+      "recomputed": 0.6141708936233657,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 25,
+      "stored": 0.6137098833136904,
+      "recomputed": 0.6137098833136905,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 26,
+      "stored": 0.61324966408319,
+      "recomputed": 0.6132496640831901,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 27,
+      "stored": 0.6123273789543391,
+      "recomputed": 0.6123273789543391,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 28,
+      "stored": 0.6081303505326349,
+      "recomputed": 0.6081303505326351,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 29,
+      "stored": 0.6049588041701048,
+      "recomputed": 0.6049588041701051,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 30,
+      "stored": 0.6174019699122887,
+      "recomputed": 0.6174019699122887,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 31,
+      "stored": 0.6180507307969141,
+      "recomputed": 0.6180507307969141,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 32,
+      "stored": 0.6175679863781902,
+      "recomputed": 0.6175679863781902,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 33,
+      "stored": 0.6166035975240844,
+      "recomputed": 0.6166035975240844,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 34,
+      "stored": 0.6137074215166529,
+      "recomputed": 0.613707421516653,
+      "ok": true
+    },
+    {
+      "unit": "noise-grid-1044",
+      "point": 35,
+      "stored": 0.6088848900961471,
+      "recomputed": 0.6088848900961472,
+      "ok": true
+    }
+  ]
+}

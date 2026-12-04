@@ -1,0 +1,1554 @@
+{
+ "sources": {
+  "qip-v2433-fablab/results/units/refine5-2-000084.json": "ab9924f189a7a66af3171ca5ab588b89e5fa3faec59c97c722907ec0f6ca7943",
+  "qip-v2433-fablab/results/units/refine5-2-000353.json": "cf7d642350d91bcf8613e47d908fdcbe82c7b52ddf939fa603c54ad1a013673d",
+  "qip-v2433-fablab/results/units/refine5-2-000628.json": "2331cda4630d7a807f1d3f9a721769e3e8641c81bec7acd03bd9dece97e19906",
+  "qip-v2433-fablab/results/units/refine5-2-000916.json": "e1abbc2f5a38b4d0731357fbbd6f7cbc71cbe3d7274f5ee6f1a869532fe39528",
+  "qip-v2433-fablab/results/units/refine5-2-001761.json": "3934c27cc1a93d1cea09906d1eadcb66b1d87a903dcfe9aa7a6ddeca90bee883",
+  "qip-v2433-fablab/results/units/refine5-2-003009.json": "bb2cab8a573a87904df56bbf3335cc7c8d20279b5dc071f3d82e0f78de457152",
+  "qip-v2433-fablab/results/units/refine5-2-003681.json": "ae860ba4fe34c527253725b045a78dae829d2c87690ecd7141e85c42e44523e4",
+  "qip-v2433-fablab/results/units/refine5-2-003764.json": "13b7ae25e821ced01e875502678eda88ed3c54428834b1ea17d7cc91fe89e00c",
+  "qip-v2433-fablab/results/units/refine5-3-000523.json": "012db0173e4172169441d73931e9333629bf7a9c70ce67af92c35a0d38563339",
+  "qip-v2433-fablab/results/units/refine5-3-000916.json": "ae9e02c7821ac4f163f25fb3d61f5e4bdf480a8782591c54b293d93f4d3fc4c2",
+  "qip-v2433-fablab/results/units/refine5-3-001179.json": "aabbcd966dd363284b1854c9a32c2203052a306b8259281c94fba65dca6c8f92",
+  "qip-v2433-fablab/results/units/refine5-3-001217.json": "021445ee11569cb6542fc491e573fab6fba8377972c58cf08024366e300a0cf6",
+  "qip-v2433-fablab/results/units/refine5-3-002219.json": "b7ae79c39f19e4d1a944f1d980a290ef1e0fce0c8d36b5604b0842b2f67f444e",
+  "qip-v2433-fablab/results/units/refine5-3-002683.json": "5dc4102fffed26fc5a7462f6ef4111d23b6bc9838322f56e700cfe14805b648e",
+  "qip-v2433-fablab/results/units/refine5-3-003297.json": "cff6709c8e753ed0ac1330187bc5869269e5a61235c6144356ffeac48d455957",
+  "qip-v2433-fablab/results/units/refine5-3-003681.json": "d551b6efaa8fd3098bf49c7b7996b4c9bf8f4080e0e40c69c080c4a76f1c0b2f",
+  "qip-v2433-fablab/results/units/refine5-4-000139.json": "18f72209683cafd5bc3fef2f6057144591c3d7a0c2b87ac46d323c698ad497e0",
+  "qip-v2433-fablab/results/units/refine5-4-001217.json": "ab8454593db22e1058dc0604462084e682613b4b8b99a0b1a0dd21dd373d3e86",
+  "qip-v2433-fablab/results/units/refine5-4-001374.json": "6af55c1deddacf363ab210f302b37183efa5535fabc5163ff4fabf3c56dd00fe",
+  "qip-v2433-fablab/results/units/refine5-4-001827.json": "65b5fa377a9d62b1d931da1e4c4d66eab0f40c05fb106cca5fb87b771ee22296",
+  "qip-v2433-fablab/results/units/refine5-4-002163.json": "0461e48f6e1045e3ca1e3649e74d9fad7bbd3e8a51a65c27846ffaa7cc439674",
+  "qip-v2433-fablab/results/units/refine5-4-002209.json": "15f7cd0c05385a8e9b2bb74f0445b9257e5c42efbb301f9e4ea6fec32ef97a85",
+  "qip-v2433-fablab/results/units/refine5-4-002683.json": "5c1530a34117b688c7d296668f4072fc0b49b92edf6588bf6b810982d8ebf1a7",
+  "qip-v2433-fablab/results/units/refine5-4-003643.json": "c6d396d728fe98cbf892878db751931a6763e4bd2ed471f85963f5e233d4c3cc",
+  "qip-v2433-fablab/results/units/refine6-2-000353.json": "f761549668181ad54607fe2360e3c18af7d3616c04573d3d348777e7ed9f90a1",
+  "qip-v2433-fablab/results/units/refine6-2-000628.json": "58d1bd9f544fc4eda754716651f325703851a4fce250f56e90ad6f7cfa51a143",
+  "qip-v2433-fablab/results/units/refine6-2-000916.json": "ec003fcae9f1f9a1e642368e756acd44a95123da7cf2bf913a2564758c500cb7",
+  "qip-v2433-fablab/results/units/refine6-2-001761.json": "f0a07a666337c42b1b0d790db411605ad8c2fc595e6b758a5e0751570501d7ad",
+  "qip-v2433-fablab/results/units/refine6-2-002836.json": "27d7c41a6a6ee2023ee7f0d9fa83c286dc1f599fa8f2a94dafb38690296fdee9",
+  "qip-v2433-fablab/results/units/refine6-2-003009.json": "46e23d51cf272efbb51f4f6cd1cc20bab722aa4f2aa7dfed79a8322f072105f5",
+  "qip-v2433-fablab/results/units/refine6-2-003681.json": "78ff4b25caf9b28e6ae504520eadda55a6ec5e1dfa98cbc402f8e5ce26578820",
+  "qip-v2433-fablab/results/units/refine6-2-003764.json": "30a8088b1dc1154e36373548a7a841c52b7666fe28bdb657964e73a0f11de93e",
+  "qip-v2433-fablab/results/units/refine6-3-000523.json": "c24b9c652e12d45342f9f6058927d370ef1f1e2dfa67293facc013482b33b91f",
+  "qip-v2433-fablab/results/units/refine6-3-000916.json": "8876ac1b7c6bbbb10b3f6059f6693288abe77712392e0358dc6aa8095c99cab4",
+  "qip-v2433-fablab/results/units/refine6-3-001179.json": "fd0aea8f7c8ca6198c7d8d84827ad2f18c5ad76d07e3ee982179bade46756fc2",
+  "qip-v2433-fablab/results/units/refine6-3-001217.json": "d129018c40e0300958c0d79059bbb0ed37a0d4a3db9072694ca181985509ba8c",
+  "qip-v2433-fablab/results/units/refine6-3-002219.json": "51da815f93ee88ba18dffde42d5d3c64fe966df2d3c329fe542f4834a0d559a1",
+  "qip-v2433-fablab/results/units/refine6-3-003297.json": "46619fe4a45c79627b47b250e0042c614cea4b7962e13e9ff298c3905b839cb2",
+  "qip-v2433-fablab/results/units/refine6-3-003643.json": "68fc3421b3347c7b9067c7d0ee1c3a0802c79b42823a3443f016a8c641f79630",
+  "qip-v2433-fablab/results/units/refine6-3-003681.json": "c0aa2e1d6c6001aa377d7f959703029798e2fde60f57ebf63487ab87bfbf8ac2",
+  "qip-v2433-fablab/results/units/refine6-4-001217.json": "bdce2250ba101d2b6f612a77ca86937382ad772c419d31ff1915f76dbdee4605",
+  "qip-v2433-fablab/results/units/refine6-4-001374.json": "69022dda588ab8d554adcc34df24c7a458c453893af4bbffa4bcad938d7b8151",
+  "qip-v2433-fablab/results/units/refine6-4-001506.json": "f4d6557fc6d8701991b40b8ba9905a4c5ea252cebff78cb467df384c281185e3",
+  "qip-v2433-fablab/results/units/refine6-4-001526.json": "f8ea46f70bddc9d2101122c3b8797b0c65240567a20b324efa9fe2f96cb0681e",
+  "qip-v2433-fablab/results/units/refine6-4-001713.json": "15731c49c5fd3b0158b644cc8e8773985c482995c54950451249fcb88279f8d1",
+  "qip-v2433-fablab/results/units/refine6-4-001858.json": "a75080d19c658eed8a214019fc957d2d0919e7c61a3796e6906e4e9eeb3ad69b",
+  "qip-v2433-fablab/results/units/refine6-4-002604.json": "28635a5f95a8e870cf806f064de6c93ded82ec37a1ad16c088469e0f4cdcee4b",
+  "qip-v2433-fablab/results/units/refine6-4-003382.json": "5b65ac3a2cd680cda2a89b7d9647c60ec6d6b43c8d10b851d1b48315b28c4963",
+  "qip-v2431-fablab/results/units/memory-map-4-0000.json": "9f8732aa308442d61f59589d1d42a738c3276dadd73063ced910540a4e44bbba",
+  "qip-v2431-fablab/results/units/memory-map-4-0004.json": "9c08525a0671f599b75ec3cd2009def6123ea0c9299f67e00ed5d9faeed0d13b",
+  "qip-v2431-fablab/results/units/memory-map-4-0008.json": "637f5f0a4fe8bf3cc388ffc111a76600750f14621754268e2815c2c54320e92a",
+  "qip-v2431-fablab/results/units/memory-map-4-0012.json": "9f26b618301cacc71258c8d4cd5f3ae81e8a4f8cf7324961480e693452e73c87",
+  "qip-v2431-fablab/results/units/memory-map-4-0016.json": "b9944d56e83854c43f7d5c512a1fe96e744ec2932e89577ecf261b74bca30d59",
+  "qip-v2431-fablab/results/units/memory-map-4-0020.json": "048cb90c3c74e3ab845e97cd03d9849bac3e80649555ea75a95c0f10ad42b433",
+  "qip-v2431-fablab/results/units/memory-map-4-0024.json": "5441cb8507658a4f30524ed552885c74ccf5677e7c5ad3c08f57e16c1c74b498",
+  "qip-v2431-fablab/results/units/memory-map-4-0028.json": "30a4d6181ede610f11b92c82e6391bebbc632182a50ac38e70d5bab95d4632f7",
+  "qip-v2431-fablab/results/units/memory-map-4-0032.json": "4f556058bafedcdd5d282240a72c1f2830a5d7f9755c903ab60312e44d99674c",
+  "qip-v2431-fablab/results/units/memory-map-4-0036.json": "8b0e0f53b01e23a61927a73d02f313495e946655171cc43fab952ac4cee9b41f",
+  "qip-v2431-fablab/results/units/memory-map-4-0040.json": "0728dfbce005a39378fcfd9594089f4b8c74ca4a7697e0a590755c76a126555c",
+  "qip-v2431-fablab/results/units/memory-map-4-0044.json": "72d8da036d47cf2b3dfa808db787dccd5dd231f396ec22c699aeff316f38f682",
+  "qip-v2431-fablab/results/units/memory-map-4-0048.json": "23093df981ebc7205d33b3dc66e976579e313a26d9ba7b0bdfbf6e967828ec2c",
+  "qip-v2431-fablab/results/units/memory-map-4-0052.json": "03331ccf60c475cba8a1ca8b5a4f5741c6f701a9fac934bc2d7c8e9b839846ea",
+  "qip-v2431-fablab/results/units/memory-map-4-0056.json": "39027febbaeaedc4bfe78cabb74bde40da4bfed4d4740b66247670a3b112c654",
+  "qip-v2431-fablab/results/units/memory-map-4-0060.json": "bf05ef865939cefd38db516c0dbe7b10a08aa654c0b5203901fd2ee1df6297c5",
+  "qip-v2431-fablab/results/units/memory-map-4-0064.json": "e99f2304a48c6b6b69721ea38533a991b86c2b1d7680d482021ecc7cbfee8279",
+  "qip-v2431-fablab/results/units/memory-map-4-0068.json": "14abe980724f51878c9758b0ef2025dce7b9ddc381aa38ab8b08673c30e9a617",
+  "qip-v2431-fablab/results/units/memory-map-4-0072.json": "999cb9d3c146a526a3e923d41f70570a9cda730577c74f7cc992e45ca444a4aa",
+  "qip-v2431-fablab/results/units/memory-map-4-0076.json": "cb1497c992e30ce1bb66bbca83303ff1b0fc03dcb98fb03395fc9127a220203e",
+  "qip-v2431-fablab/results/units/memory-map-4-0080.json": "a3cfe985604ede84a4734a3f9894b358a60d30014f15ed978263b1d6463f3254",
+  "qip-v2431-fablab/results/units/memory-map-4-0084.json": "f075628d086282e5508545441de96b8661b724966993ff77c36266c2f633de1d",
+  "qip-v2431-fablab/results/units/memory-map-4-0088.json": "6b397f848ffe7756233998e899c173edb9293b0443c6cbd295c7b46aa22fb056",
+  "qip-v2431-fablab/results/units/memory-map-4-0092.json": "f7313cfafed1627892ac5263eefc23165accfc4cd8424d52dc5a76ea5f4cf023",
+  "qip-v2431-fablab/results/units/memory-map-4-0096.json": "7579f4d45bfab6560d19c5725cdbba1832aae70714e04339a014320ed4f17389",
+  "qip-v2431-fablab/results/units/memory-map-4-0100.json": "e52bf43f825a09fe3447299a43ec9b14d3b5e4e4bcc77fa5428c65faa916698a",
+  "qip-v2431-fablab/results/units/memory-map-4-0104.json": "48e165977c37ec1fd1e0a6bba2e65f46bb8d087e8675513c139d2ebebb720b7d",
+  "qip-v2431-fablab/results/units/memory-map-4-0108.json": "053cc4fae552b2cc61b0076b9b2022cc418e1efd545b00a56da81d8c4db4f8aa",
+  "qip-v2431-fablab/results/units/memory-map-4-0112.json": "ad2bf1c07de6905c8aa6ba860255f9acbb4adf9000a0cf067a1ff43e82fde458",
+  "qip-v2431-fablab/results/units/memory-map-4-0116.json": "7ad8e24ae743f0c7480a0fd461bcf08adf061d2e31178032ab9b42af2776ecd0",
+  "qip-v2431-fablab/results/units/memory-map-4-0120.json": "c08bd8c86dff4a9419c81e6372afa2267b5b4c0a058c8f8cafb9647bf1f481d3",
+  "qip-v2431-fablab/results/units/memory-map-4-0124.json": "aa3a3866922cc13d9f1450c940d2e2e8f029a10160e2b024f71249f30acfb628",
+  "qip-v2431-fablab/results/units/memory-map-4-0128.json": "7641d16bd6494c1df9f3f9e6c95eb0879e7b9ba3f12274aa7aea8448e627b1b7",
+  "qip-v2431-fablab/results/units/memory-map-4-0132.json": "7ece32755ba320506cd37d820f753420a6d9707f0f46fe1a32b42cc42a0a6461",
+  "qip-v2431-fablab/results/units/memory-map-4-0136.json": "510f47e27b8528b0dc328b093e29ec105b78ee29b38e9bf4c771f6dcf887970a",
+  "qip-v2431-fablab/results/units/memory-map-4-0140.json": "fa077685162826c6b2c49202432751fb7057bb3a2446ec8db33ecb14c72d7454",
+  "qip-v2431-fablab/results/units/memory-map-4-0144.json": "ca6d2725d4097b40df7a153ee3df70d829cd6bbbb245d7058f45ea9fd7e3ae4b",
+  "qip-v2431-fablab/results/units/memory-map-4-0148.json": "3a3fd9d28c1c9712e002827821fb63cd8b5f1a1bfcc45e99a3aae7743228bb63",
+  "qip-v2431-fablab/results/units/memory-map-4-0152.json": "226325f4c28b01ec2fd878a1af75ba07e9220044191909009eb4661491a2cfe5",
+  "qip-v2431-fablab/results/units/memory-map-4-0156.json": "b29ace43864ef2996740bf0ee260586764e7d4962e1e845c9e98bc69ec9a83c5",
+  "qip-v2431-fablab/results/units/memory-map-4-0160.json": "e4c29f2e3dfb6555f97cd13316d89e7a179f40d10e9883f4a3fff782f45379ce",
+  "qip-v2431-fablab/results/units/memory-map-4-0164.json": "4b25914a2e5593aef9bbd4f9d3c7a3fc559047495afd0fe26e970cd09c32f52e",
+  "qip-v2431-fablab/results/units/memory-map-4-0168.json": "cd814fbc8323677e274eca90aa3f3683acd970a189674369173c9af75685906d",
+  "qip-v2431-fablab/results/units/memory-map-4-0172.json": "b151dc9542df935ebd1119f89fc0edcf7119de80b2d8633f1f447bf1d4422167",
+  "qip-v2431-fablab/results/units/memory-map-4-0176.json": "cf72656bf1477d2842070fe65c855d9aa8ed92c142f9db6a2df10ecbac713a33",
+  "qip-v2431-fablab/results/units/memory-map-4-0180.json": "d8bb6fd7b2b37ad4d9af881a57f66c87cd34330377b946000d037395b57de94c",
+  "qip-v2431-fablab/results/units/memory-map-4-0184.json": "756008e2cb75e371546a35a21feb71d8a2d32f9c4b68db4deb8f0a65110f51e9",
+  "qip-v2431-fablab/results/units/memory-map-4-0188.json": "a662ef5d15bc2069c1d6d6fc65358f298748cc03b1654190ec6892774f5179cc",
+  "qip-v2431-fablab/results/units/memory-map-4-0192.json": "e014500ede7cee69a3ee370766caec3870647ec63b1f62cab2ea2afb13a759b5",
+  "qip-v2431-fablab/results/units/memory-map-4-0196.json": "359e4dde3f2925c339d20c269b4ebbb88a4fcffd581df87f4f7ee950df73dbfb",
+  "qip-v2431-fablab/results/units/memory-map-4-0200.json": "efcab8ddc3bab0b57c6d062b94e9f3ad471c71e3a7a891d9b3951348a728b7ed",
+  "qip-v2431-fablab/results/units/memory-map-4-0204.json": "3b2328bcf4c33caa9bd98d48fd9b3fb29d4baff63697de75bff2e04b2e7c44c4",
+  "qip-v2431-fablab/results/units/memory-map-4-0208.json": "05c3443ea2b1ba6cbf8db7083a4b766948c423657d3b824192212a31f7a32e84",
+  "qip-v2431-fablab/results/units/memory-map-4-0212.json": "e8ea45ef2c38ae981b70d9a6f6d0d743abe0162e4bad09201c9414e6847f609c",
+  "qip-v2431-fablab/results/units/memory-map-4-0216.json": "013bb2c202d74b061b0323cb577e43c837c3b77afa8d0497c47753a37c5f2864",
+  "qip-v2431-fablab/results/units/memory-map-4-0220.json": "1f38e544b6f41fc23a98b6efa01658c537b371b5d934104b4e5841c6adcb7702",
+  "qip-v2431-fablab/results/units/memory-map-4-0224.json": "3966767121bab389051816716c1fe627cecc7d02ba7eaf85fd6ef97284bbd3e3",
+  "qip-v2431-fablab/results/units/memory-map-4-0228.json": "7ec4e0e768347c2ed1a6a0020f26e5eaf9e37cf36be96b19d17b198c202a7670",
+  "qip-v2431-fablab/results/units/memory-map-4-0232.json": "1bb31e278820465b14cdaba81bb8a3d4fe0ebf2da90120f587efc7941d650b2b",
+  "qip-v2431-fablab/results/units/memory-map-4-0236.json": "e0ff2838ef2b8758306cd87f636b2500a934e454a2077d28db1df967513e1a08",
+  "qip-v2431-fablab/results/units/memory-map-4-0240.json": "5ca9e22d7bbdc712c6eee087a1acf9ec0cd962dd4348be65e0165b22c3a631b5",
+  "qip-v2431-fablab/results/units/memory-map-4-0244.json": "0713924a25d0be56b88d218375009db732162f0eeb1acdf7fec0af9373834561",
+  "qip-v2431-fablab/results/units/memory-map-4-0248.json": "cbc014e12d6f02ee8939bd185848aa4293b24524d85e105b8889306130beb703",
+  "qip-v2431-fablab/results/units/memory-map-4-0252.json": "4cd651c28082a5e73a37d6b3bad962520235ab2bdddd5a077baf6dd511840ec6",
+  "qip-v2431-fablab/results/units/memory-map-4-0256.json": "73644330a2df43ed41bf667708355903a16a2a05d5b8d1ae7cb3fceed5f256bb",
+  "qip-v2431-fablab/results/units/memory-map-4-0260.json": "7f3458a5bf2bef0bbfa1597cab82fe22b9d14e48381ad0c5b45f92071df49092",
+  "qip-v2431-fablab/results/units/memory-map-4-0264.json": "0de32acbd2750884440051198adadcaf5630a40ad8b4a741c2729cde86b500d2",
+  "qip-v2431-fablab/results/units/memory-map-4-0268.json": "cbfcf62939cbe283798d0e72f7a0cc6977cd98d9433fff220bb020f0e462ad3f",
+  "qip-v2431-fablab/results/units/memory-map-4-0272.json": "941ee8a5dbf973455a7ea967eb86e5deaa6a0a3668e82c41c72b2cb4ed4354c2",
+  "qip-v2431-fablab/results/units/memory-map-4-0276.json": "da1910ca245e1c93e85c01935f8010bddc5d5d9a233a59f5a92e444662c89f1e",
+  "qip-v2431-fablab/results/units/memory-map-4-0280.json": "666b8a51c7322c2cf1c1d6639e404c183fad63208a20852339e34d448a0e7d9f",
+  "qip-v2431-fablab/results/units/memory-map-4-0284.json": "f382c990bb9ed6d0e4b9a61e0c4600457f5021e46b7970627fe666e69dfa0e59",
+  "qip-v2431-fablab/results/units/memory-map-4-0288.json": "2b2e4ef80ec930e9565b53fab5fa4cc5690de87809d31ebb69bdf410b35aa56c",
+  "qip-v2431-fablab/results/units/memory-map-4-0292.json": "6ffff9027156edf43aeefc926051c92630631ce6e11bd44b9281456ce808d73b",
+  "qip-v2431-fablab/results/units/memory-map-4-0296.json": "cff3b62823c3cb8a173526d6a353158eec498c86572771aac14d9abde0a55769",
+  "qip-v2431-fablab/results/units/memory-map-4-0300.json": "2060bd0f952e22db008af7c5b45fb186a2d5a2b61b41dd799875a9187e64eb35",
+  "qip-v2431-fablab/results/units/memory-map-4-0304.json": "2efe95da128344f88b5170435194afc7b583a7d9df312f98c3ec5ed4a388327d",
+  "qip-v2431-fablab/results/units/memory-map-4-0308.json": "b06e71e8aa113865b057d5e6e539c7be8c0d74dd0411af609ac477f28de05217",
+  "qip-v2431-fablab/results/units/memory-map-4-0312.json": "e581d6db1b4ecd88e261b5bb56e32cae963db1179bc921cec13489d5d905fa76",
+  "qip-v2431-fablab/results/units/memory-map-4-0316.json": "1630b71800b3ccbd7af5c793e7f8f3aa29766a36d332e079fc9615f860f846e7",
+  "qip-v2431-fablab/results/units/memory-map-4-0320.json": "c19618267051abe71fddbd788e7898bb97de73d49902c75220ad9f5f4f406fd6",
+  "qip-v2431-fablab/results/units/memory-map-4-0324.json": "dc2af6b9f546c02c7235e7e03ab7129e389c55a6ebd6fb59436cd54b8ff20259",
+  "qip-v2431-fablab/results/units/memory-map-4-0328.json": "bcff44fd13b9857c431359ee0bfac4e9f57aeb2950ba182867221a1cb0abe55d",
+  "qip-v2431-fablab/results/units/memory-map-4-0332.json": "062398a8548cf591776ee6702a5a998d50cb6461edf934997ba4759033cd6f21",
+  "qip-v2431-fablab/results/units/memory-map-4-0336.json": "7f76124d51c7b19e40427ba934e59d6c213376ff1e2c2142e6d82b3c162efab9",
+  "qip-v2431-fablab/results/units/memory-map-4-0340.json": "eeccdab6432124267a428f0949232b5e2aeba48096d1a5f706c89197df0ac704",
+  "qip-v2431-fablab/results/units/memory-map-4-0344.json": "b5718f045f3403e1ed8e88db2897085ce892981267bb8233c17917dccdc0b646",
+  "qip-v2431-fablab/results/units/memory-map-4-0348.json": "89200693b6086e5daca6a017b9c95f8fb9c390804396d99133ce8b2279252fc1",
+  "qip-v2431-fablab/results/units/memory-map-4-0352.json": "9a6ec1c5f3d01877d27f2271714913a5a5af1cde0f04f47457bcc569d078667c",
+  "qip-v2431-fablab/results/units/memory-map-4-0356.json": "ea26b7bc824efccc682bf95e52390eacae0199f569abf7c3983cf26f93b55089",
+  "qip-v2431-fablab/results/units/memory-map-4-0360.json": "c782e5f751c4ea20e3595ac5f8300e981d9908a170e225f3ff86ea856a8ec6b2",
+  "qip-v2431-fablab/results/units/memory-map-4-0364.json": "a39301c60bccf1bce4f1807b1b9eb60c5fbcdf8f9268c3d85f48ce260cbf0139",
+  "qip-v2431-fablab/results/units/memory-map-4-0368.json": "28162963e2c66ebdfff748ae6e635b27d3b150ab9850c1b894049e67b49e7930",
+  "qip-v2431-fablab/results/units/memory-map-4-0372.json": "fe958e58e5129ad6ca871b16528b6a3a18f0094b72a2514e1cf49b6b901b356d",
+  "qip-v2431-fablab/results/units/memory-map-4-0376.json": "848fca6804e27ffab8b4a1e5464a2bba559cfe22cd6033d059fbff662d0d2fbb",
+  "qip-v2431-fablab/results/units/memory-map-4-0380.json": "4520c60163c06729e414d46d2a29e507a481847c8cf2ace286a7a3594a23a827",
+  "qip-v2431-fablab/results/units/memory-map-4-0384.json": "16a1f80fcba5b551dd80757d093bde30a71da6effde81e900abbea4f6370f7af",
+  "qip-v2431-fablab/results/units/memory-map-4-0388.json": "3624a5d88edb9feb7c7a3b383132a4d571b509475571b0482b42f9c5fc4a069b",
+  "qip-v2431-fablab/results/units/memory-map-4-0392.json": "e64a887e8c8282abc876027b10b89af12ff4c2525e464c57d3aebbd1c3dc416b",
+  "qip-v2431-fablab/results/units/memory-map-4-0396.json": "5ec66ec4d1f39d96378cc06617265f10cd5d1612b8b1411a6578b98efc47508a",
+  "qip-v2431-fablab/results/units/memory-map-4-0400.json": "adfa36e84905254975f02f6fee505bbe833c19e26959d817f631d7b25593ebc3",
+  "qip-v2431-fablab/results/units/memory-map-4-0404.json": "a450dfe8be21cb965f7088eea63ad9d239797d8937359f0d61635580b5c05551",
+  "qip-v2431-fablab/results/units/memory-map-4-0408.json": "352befbac1bfdd5f165b28a466efc0cf4cb5d14f5068ed47837b82ea1f9b743f",
+  "qip-v2431-fablab/results/units/memory-map-4-0412.json": "b57d92c9b3db5b49a164dc180b08e50e08b7bef3230238f29a4002e36b858a93",
+  "qip-v2431-fablab/results/units/memory-map-4-0416.json": "44e7296a0bea5ea2761bf297e712e53a1052148f26620b1b5f628ad9974bf4bd",
+  "qip-v2431-fablab/results/units/memory-map-4-0420.json": "81e712e229130fcac0da77633c7f45750601d0fb6d74c4960ade6c02717d0ad3",
+  "qip-v2431-fablab/results/units/memory-map-4-0424.json": "78cb70e1b8d12c0abe78acc6bbedcbb46c3e7e226233e67a58a9a98548735a4a",
+  "qip-v2431-fablab/results/units/memory-map-4-0428.json": "36520444cbb3a6ea7156f9c37740242fa403417f55cdccabb48c2620f37e1ba6",
+  "qip-v2431-fablab/results/units/memory-map-4-0432.json": "6acf7b23201c8408cb0dc552a87f8c76d32f0dc6c27073cc758c375edc526757",
+  "qip-v2431-fablab/results/units/memory-map-4-0436.json": "e5ee68a59577e0f346509ad4b974df43bf252e0de2087897650834439e6ebe4f",
+  "qip-v2431-fablab/results/units/memory-map-4-0440.json": "543e8954b5312b5ebe6d8cc03bd2bf488704d26b71bc4b2dde3f97cc78adf8af",
+  "qip-v2431-fablab/results/units/memory-map-4-0444.json": "ced4bc3a219ff4530c61976429c8e970bc92b5235a9168f594c5896acc3db07a",
+  "qip-v2431-fablab/results/units/memory-map-4-0448.json": "7f3929cc34f52daa193937b30785bc36a9caa906638ccb1cd06f83c0da7c7f5e",
+  "qip-v2431-fablab/results/units/memory-map-4-0452.json": "a758d48a56dd9a5b55900bbfcc14e3e2e933fa01753fe852f67fecb5f657730b",
+  "qip-v2431-fablab/results/units/memory-map-4-0456.json": "a4dfef941427af9e759d10bff01bdf21fa92c8b0fb65a72579b0b8bd01fb5d2c",
+  "qip-v2431-fablab/results/units/memory-map-4-0460.json": "4d181600ecd0e2c699d98e5600e01bfcd557a995cb8c827435b2ddbddd781ebb",
+  "qip-v2431-fablab/results/units/memory-map-4-0464.json": "9761361ea230c32fb04d11c73f49d713e34b02faec3d99808fb8a554c01f8540",
+  "qip-v2431-fablab/results/units/memory-map-4-0468.json": "559da4565eaf03965716403aa6a7c0af89c696e1895449947fa87f14ef26029b",
+  "qip-v2431-fablab/results/units/memory-map-4-0472.json": "67284bfd36423519a5c461b8d0b770b142ee812aaebdd0aa32aa13afd8a880a8",
+  "qip-v2431-fablab/results/units/memory-map-4-0476.json": "441d04be03e375bdd49c9a4f3ed7a78e9044be151fa41c822924dfd30080eba8",
+  "qip-v2431-fablab/results/units/memory-map-4-0480.json": "2ad9b81224c1cf083066e932de926605fcea4233b56640735d5d2b0f816304ea",
+  "qip-v2431-fablab/results/units/memory-map-4-0484.json": "574bf346e042530cb6f6e0eb4677cdc117c6ff620ba0880eb510b9e4a943de9e",
+  "qip-v2431-fablab/results/units/memory-map-4-0488.json": "1f1fb1adb33bb18126ac3a8f5c8354bfea74289e70fa097cd814f540ca321ba1",
+  "qip-v2431-fablab/results/units/memory-map-4-0492.json": "4773ad836982da79f345b351d8c5959dc3ce75abb990987f0938a78fe685a90a",
+  "qip-v2431-fablab/results/units/memory-map-4-0496.json": "3b37f28e6f7dc8c187297123c667ddba4937a769b6aff42f497145f8df65f51e",
+  "qip-v2431-fablab/results/units/memory-map-4-0500.json": "45392f2c7479bbef49c1259175b129cfceb962a605b330ac6a6ad281846933a7",
+  "qip-v2431-fablab/results/units/memory-map-4-0504.json": "6f58e09fd539b2a580930349dc8a2d258236c6a5ebcdff141231e4e2d9e176bf",
+  "qip-v2431-fablab/results/units/memory-map-4-0508.json": "3d68cc8ac34093141c3da4fb2d66319edd1a4b9f913e85da8e0a2cfd89c63324",
+  "qip-v2431-fablab/results/units/memory-map-4-0512.json": "12672bf2ed7ca22d6eb9b0b3c273f1fe87d9aecb3644a36e0841e3f0fb0a5665",
+  "qip-v2431-fablab/results/units/memory-map-4-0516.json": "fddb95198a4decf283ade3b341a1390416fb0ecd702cd0a96142ae3599d1610a",
+  "qip-v2431-fablab/results/units/memory-map-4-0520.json": "0de6716d1716ba6d5a8038228c54ca49fc369c56608b3f649dc21b9a3f270d93",
+  "qip-v2431-fablab/results/units/memory-map-4-0524.json": "e76f5e3be2e343da36c19062ac63069f473079e0edd6adb8c3764e79409720df"
+ },
+ "points": [
+  {
+   "label": "refine5-2-000084",
+   "r": 5,
+   "sines": [
+    0.5486075088192592,
+    0.4894796683547611
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    -0.022992096854436667,
+    0.0217972277090846,
+    0.08919598074326275,
+    0.04359715856661191
+   ],
+   "stored_best": 0.713510697551256,
+   "stored_joint": 0.7135146950298539,
+   "stored_parity": 0.7135058650184474
+  },
+  {
+   "label": "refine5-2-000353",
+   "r": 5,
+   "sines": [
+    0.4811792905711627,
+    0.5315730310776416
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    -0.3419726713445827,
+    -0.19054151883722772,
+    -0.25964652713081293,
+    -0.2721957845506725
+   ],
+   "stored_best": 0.7126244273200346,
+   "stored_joint": 0.7126285640963156,
+   "stored_parity": 0.7126195006512731
+  },
+  {
+   "label": "refine5-2-000628",
+   "r": 5,
+   "sines": [
+    0.5106430558626016,
+    0.47788459911862446
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    0.15124869377819106,
+    -0.04857609301461514,
+    0.022871240784605985,
+    0.22223410273843663
+   ],
+   "stored_best": 0.7117038740884699,
+   "stored_joint": 0.7117082010694848,
+   "stored_parity": 0.7116991909725976
+  },
+  {
+   "label": "refine5-2-000916",
+   "r": 5,
+   "sines": [
+    0.5364483192097396,
+    0.45012529894302133
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    -0.32295707045879984,
+    0.349961484163907,
+    0.41346142244460304,
+    -0.25193208845217957
+   ],
+   "stored_best": 0.7120878679963998,
+   "stored_joint": 0.7120917111961239,
+   "stored_parity": 0.7120828886929321
+  },
+  {
+   "label": "refine5-2-001761",
+   "r": 5,
+   "sines": [
+    0.4757147678083129,
+    0.5130255891963316
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    -0.023246521026310637,
+    -0.06024755991729865,
+    -0.1316204788833965,
+    0.04838357395631022
+   ],
+   "stored_best": 0.711748224197648,
+   "stored_joint": 0.7117525347245801,
+   "stored_parity": 0.7117433781028861
+  },
+  {
+   "label": "refine5-2-003009",
+   "r": 5,
+   "sines": [
+    0.4645018119190354,
+    0.5372041125174292
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    -0.2106390096073925,
+    -0.019221482981832363,
+    -0.08446432509945918,
+    -0.14002806990964553
+   ],
+   "stored_best": 0.7124568703370604,
+   "stored_joint": 0.7124608118890002,
+   "stored_parity": 0.7124518748558363
+  },
+  {
+   "label": "refine5-2-003681",
+   "r": 5,
+   "sines": [
+    0.4795534168424638,
+    0.5228195500403672
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    -0.1079858693375455,
+    -0.0014780029345189672,
+    -0.07171126435585258,
+    -0.03678273364190077
+   ],
+   "stored_best": 0.7122329998848052,
+   "stored_joint": 0.7122372249303749,
+   "stored_parity": 0.7122281039775025
+  },
+  {
+   "label": "refine5-2-003764",
+   "r": 5,
+   "sines": [
+    0.5252348967096623,
+    0.47625287974187813
+   ],
+   "perpendicular": 3,
+   "mask": 31,
+   "phases": [
+    0.1028586460167081,
+    -0.04945181886161648,
+    0.019566494784729393,
+    0.1742650161777429
+   ],
+   "stored_best": 0.7122520863833418,
+   "stored_joint": 0.7122562693785492,
+   "stored_parity": 0.7122471041327113
+  },
+  {
+   "label": "refine5-3-000523",
+   "r": 5,
+   "sines": [
+    0.5016901033559407,
+    0.5308679301069787,
+    0.4570671551846317
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    -0.022701537663387637,
+    -0.07062793538495071,
+    0.03904884419758346,
+    0.06860739375813603,
+    0.04741316360109611,
+    0.008087647717288728,
+    0.07124634851750897,
+    0.1231678361121964
+   ],
+   "stored_best": 0.6909253966122061,
+   "stored_joint": 0.6909353747945004,
+   "stored_parity": 0.6909106966887815
+  },
+  {
+   "label": "refine5-3-000916",
+   "r": 5,
+   "sines": [
+    0.5364483192097396,
+    0.45012529894302133,
+    0.48160715408448596
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    -0.1344516157458191,
+    -0.0904038992364725,
+    -0.14196356467813417,
+    -0.09085994414156476,
+    -0.07569030311098306,
+    0.0009457170915981038,
+    -0.06695891344764338,
+    0.02808577120859516
+   ],
+   "stored_best": 0.690383832404125,
+   "stored_joint": 0.6903934553227838,
+   "stored_parity": 0.6903689098731637
+  },
+  {
+   "label": "refine5-3-001179",
+   "r": 5,
+   "sines": [
+    0.6179947739201452,
+    0.5344092262967024,
+    0.5660492308961693
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    -0.17696086951064852,
+    0.05448525343406128,
+    -0.08871498132454612,
+    -0.014500557998319797,
+    0.008182592883730425,
+    0.049015954736721636,
+    0.0743448190067477,
+    -0.040512354587559266
+   ],
+   "stored_best": 0.6986391268447036,
+   "stored_joint": 0.6986489304676874,
+   "stored_parity": 0.6986248402715854
+  },
+  {
+   "label": "refine5-3-001217",
+   "r": 5,
+   "sines": [
+    0.46503881495482347,
+    0.5167166377086687,
+    0.5597830187271029
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    0.09377300317208923,
+    0.1733840069998338,
+    -0.07878217464886678,
+    -0.1640110937229056,
+    -0.31139617405843806,
+    -0.05840014455884714,
+    0.15588189423953483,
+    0.24466192409119675
+   ],
+   "stored_best": 0.6927357099764697,
+   "stored_joint": 0.6927452688118714,
+   "stored_parity": 0.6927208610327162
+  },
+  {
+   "label": "refine5-3-002219",
+   "r": 5,
+   "sines": [
+    0.5532380093936808,
+    0.5252369081554207,
+    0.5917168803080131
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    -0.2631268085514694,
+    -0.22378960156258643,
+    -0.12082655070900676,
+    -0.33587723928167956,
+    -0.3583628066380165,
+    0.02240338096010946,
+    -0.24012638992426788,
+    -0.11300447552336919
+   ],
+   "stored_best": 0.6968862148220787,
+   "stored_joint": 0.6968962836910244,
+   "stored_parity": 0.6968719941081558
+  },
+  {
+   "label": "refine5-3-002683",
+   "r": 5,
+   "sines": [
+    0.5791112882361631,
+    0.5485946100980073,
+    0.5251623173517146
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    -0.2825570210190202,
+    -0.28483276475129404,
+    -0.3697624578752979,
+    -0.09569781549547784,
+    -0.06465097380388933,
+    -0.34939908106812656,
+    -0.1357689158129536,
+    -0.1448751077635847
+   ],
+   "stored_best": 0.6962157555041564,
+   "stored_joint": 0.696225931671974,
+   "stored_parity": 0.6962020448598011
+  },
+  {
+   "label": "refine5-3-003297",
+   "r": 5,
+   "sines": [
+    0.4738203242432064,
+    0.5680170829364215,
+    0.5074095396885241
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    0.23812210049231475,
+    -0.006771747381741449,
+    0.009063469954223068,
+    -0.03970656687096018,
+    -0.186371470696361,
+    -0.008374470940151557,
+    0.01180099867013947,
+    0.39300875378999794
+   ],
+   "stored_best": 0.6929951565514603,
+   "stored_joint": 0.6930046808701555,
+   "stored_parity": 0.692980545980282
+  },
+  {
+   "label": "refine5-3-003681",
+   "r": 5,
+   "sines": [
+    0.4795534168424638,
+    0.5228195500403672,
+    0.42275516239897115
+   ],
+   "perpendicular": 2,
+   "mask": 31,
+   "phases": [
+    -0.03973991587375312,
+    -0.16806331224059232,
+    0.034194086065577785,
+    -0.135620324090743,
+    -0.15497078371456427,
+    0.01214244614658922,
+    -0.01902226817527124,
+    0.11552864179859425
+   ],
+   "stored_best": 0.6892730736444934,
+   "stored_joint": 0.6892822851615237,
+   "stored_parity": 0.6892585548964305
+  },
+  {
+   "label": "refine5-4-000139",
+   "r": 5,
+   "sines": [
+    0.515220846147713,
+    0.5750910792667128,
+    0.5982815133211261,
+    0.6113572529538942
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    0.012985804608733501,
+    -0.25891519495183923,
+    0.06592102565472714,
+    0.11924824150246605,
+    -0.1529116352697652,
+    -0.0011309082701457377,
+    -0.21408854679170866,
+    0.034654594423130985,
+    -0.11590027091703577,
+    -0.18824614922408844,
+    -0.016837578405193038,
+    0.024150071045137108,
+    0.06862601317198413,
+    0.16311227639226863,
+    -0.23209292128043552,
+    0.2589224866907226
+   ],
+   "stored_best": 0.6772519987013088,
+   "stored_joint": 0.677271965975486,
+   "stored_parity": 0.6772280728173378
+  },
+  {
+   "label": "refine5-4-001217",
+   "r": 5,
+   "sines": [
+    0.46503881495482347,
+    0.5167166377086687,
+    0.5597830187271029,
+    0.45178341901009844
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    -0.17506283409269707,
+    -0.27909707186382443,
+    0.28084159484133836,
+    -0.26890662713485314,
+    0.029856917657447104,
+    -0.17536472934577313,
+    0.01598335260823394,
+    -0.05277768047579211,
+    -0.1421459810347263,
+    -0.08466706761586773,
+    -0.08344073995458894,
+    0.11643184412834104,
+    -0.1802974557238694,
+    0.3716780522153323,
+    -0.0021367816266501215,
+    0.11055472117775016
+   ],
+   "stored_best": 0.6654842315100937,
+   "stored_joint": 0.6655012810654636,
+   "stored_parity": 0.6654575778510254
+  },
+  {
+   "label": "refine5-4-001374",
+   "r": 5,
+   "sines": [
+    0.4931762511314446,
+    0.43991069961703033,
+    0.5034339496796747,
+    0.5308359802802443
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    -0.10993407392647309,
+    -0.04648787896850996,
+    -0.12282977720577187,
+    0.1377116859565468,
+    -0.21713012407328047,
+    -0.11379768597174879,
+    -0.12889654622114616,
+    0.09361186578284812,
+    -0.0019137953078707719,
+    -0.05718191545867025,
+    -0.060701323093359155,
+    0.030070934024266808,
+    0.061925978892586046,
+    -0.04564191238242583,
+    0.023027508495463058,
+    0.1465814773052429
+   ],
+   "stored_best": 0.6642581386245028,
+   "stored_joint": 0.6642756005654865,
+   "stored_parity": 0.6642320055253068
+  },
+  {
+   "label": "refine5-4-001827",
+   "r": 5,
+   "sines": [
+    0.7058692407044873,
+    0.5523390520847897,
+    0.6649467429742799,
+    0.6078416863529128
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    0.0024433954866912412,
+    -0.17101694480400229,
+    -0.027184217945451998,
+    -0.1373518172984111,
+    -0.20629250019097445,
+    0.06870343469700577,
+    -0.046029839708181336,
+    0.14169296992381702,
+    0.027089700529754936,
+    -0.0038761165468995185,
+    0.12803545113777887,
+    -0.027024242105749267,
+    -0.17735028083082638,
+    0.04539575952134891,
+    -0.06681423474718061,
+    0.2397798664718032
+   ],
+   "stored_best": 0.6869981520839651,
+   "stored_joint": 0.6870143472229895,
+   "stored_parity": 0.6869715652781218
+  },
+  {
+   "label": "refine5-4-002163",
+   "r": 5,
+   "sines": [
+    0.6843303662808466,
+    0.6170878098673711,
+    0.5011674137458613,
+    0.5695329322552425
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    -0.16406852367360744,
+    -0.11049140566527807,
+    -0.06291039541179334,
+    -0.17700632955473575,
+    -0.08006889152255266,
+    0.13578591482788638,
+    -0.019855283205908805,
+    0.013250124427973716,
+    -0.05160148161321779,
+    0.012341683540507615,
+    0.09890069864705504,
+    -0.01937978580403859,
+    -0.053235758894294,
+    0.15289852162623604,
+    -0.04982952086756923,
+    -0.012792163052602317
+   ],
+   "stored_best": 0.68063371825823,
+   "stored_joint": 0.680651035955815,
+   "stored_parity": 0.6806086735434134
+  },
+  {
+   "label": "refine5-4-002209",
+   "r": 5,
+   "sines": [
+    0.49438050946992007,
+    0.5790090419122862,
+    0.45360526369768195,
+    0.6244954236244666
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    -0.007937457005670752,
+    0.02094782492782946,
+    -0.16666318179364983,
+    0.05589498463267371,
+    -0.06721149402187009,
+    -0.02546868530504282,
+    0.007225544046904103,
+    0.16845730309715465,
+    0.07158157690776658,
+    0.09088170886620696,
+    -0.18817595903625187,
+    -0.05609453226123446,
+    0.13615884035635073,
+    0.06087679538304886,
+    0.018672772545906657,
+    0.15018224420287993
+   ],
+   "stored_best": 0.6719592300905737,
+   "stored_joint": 0.6719754894398313,
+   "stored_parity": 0.6719333162372932
+  },
+  {
+   "label": "refine5-4-002683",
+   "r": 5,
+   "sines": [
+    0.5791112882361631,
+    0.5485946100980073,
+    0.5251623173517146,
+    0.4212098691950814
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    -0.12535012653741412,
+    -0.06367949715796398,
+    0.0040296380040373125,
+    -0.08828487245876272,
+    0.09576887854204219,
+    -0.02247179264638434,
+    0.016772952051944866,
+    0.030016570528765014,
+    -0.056927001551823606,
+    0.05436881915122852,
+    -0.03914725201445758,
+    0.25214847320519823,
+    -0.04521281012818528,
+    0.18654547206208086,
+    0.030017273652108704,
+    0.14383692988757113
+   ],
+   "stored_best": 0.6687892946269566,
+   "stored_joint": 0.6688084867540582,
+   "stored_parity": 0.6687664497280179
+  },
+  {
+   "label": "refine5-4-003643",
+   "r": 5,
+   "sines": [
+    0.5762233940276928,
+    0.5360730674583465,
+    0.45143947479846247,
+    0.6423393818713521
+   ],
+   "perpendicular": 1,
+   "mask": 31,
+   "phases": [
+    -0.02103310717824583,
+    -0.028926881585831066,
+    -0.04171859798291579,
+    0.06717293275689387,
+    0.037950814344589676,
+    0.003311575078332488,
+    -0.09739043176954477,
+    -0.11343118262422501,
+    -0.1181326277643989,
+    0.037136639569642645,
+    -0.027634980409098994,
+    0.08986255171202065,
+    0.1380290023542321,
+    0.15773514611369643,
+    0.025223199671341935,
+    0.08909962659539095
+   ],
+   "stored_best": 0.6741266882658719,
+   "stored_joint": 0.6741454436884081,
+   "stored_parity": 0.6741031686605085
+  },
+  {
+   "label": "refine6-2-000353",
+   "r": 6,
+   "sines": [
+    0.4811792905711627,
+    0.5315730310776416
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    -0.5418668448278006,
+    -0.38398110057882007,
+    -0.45459866877971983,
+    -0.4665378706095956
+   ],
+   "stored_best": 0.7369467573738708,
+   "stored_joint": 0.7369478961340075,
+   "stored_parity": 0.7369452518104957
+  },
+  {
+   "label": "refine6-2-000628",
+   "r": 6,
+   "sines": [
+    0.5106430558626016,
+    0.47788459911862446
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    -0.02938160796590796,
+    0.4168998038967519,
+    0.48882633202892983,
+    0.049140105803484144
+   ],
+   "stored_best": 0.7361429914964533,
+   "stored_joint": 0.7361441977358854,
+   "stored_parity": 0.7361415363734672
+  },
+  {
+   "label": "refine6-2-000916",
+   "r": 6,
+   "sines": [
+    0.5364483192097396,
+    0.45012529894302133
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    0.24104606179955318,
+    -0.11995023702441747,
+    -0.055451841960940884,
+    0.32010223254740133
+   ],
+   "stored_best": 0.736509847863355,
+   "stored_joint": 0.7365109349862705,
+   "stored_parity": 0.7365082747836401
+  },
+  {
+   "label": "refine6-2-001761",
+   "r": 6,
+   "sines": [
+    0.4757147678083129,
+    0.5130255891963316
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    -0.5591291403905162,
+    0.8033227899832432,
+    0.7320727832475803,
+    -0.4796535632640646
+   ],
+   "stored_best": 0.7361842284241666,
+   "stored_joint": 0.7361854302225928,
+   "stored_parity": 0.7361827223000144
+  },
+  {
+   "label": "refine6-2-002836",
+   "r": 6,
+   "sines": [
+    0.5404090380907292,
+    0.4599210295618832
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    0.018708776528543473,
+    0.08340741213101137,
+    0.1486192982681888,
+    0.09558703135342325
+   ],
+   "stored_best": 0.7368415845333718,
+   "stored_joint": 0.7368426628669275,
+   "stored_parity": 0.7368400420290968
+  },
+  {
+   "label": "refine6-2-003009",
+   "r": 6,
+   "sines": [
+    0.4645018119190354,
+    0.5372041125174292
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    0.13232679084294785,
+    0.45514039591297245,
+    0.38911513079392496,
+    0.20951826362339332
+   ],
+   "stored_best": 0.7368179197834046,
+   "stored_joint": 0.7368190178067016,
+   "stored_parity": 0.7368163681370821
+  },
+  {
+   "label": "refine6-2-003681",
+   "r": 6,
+   "sines": [
+    0.4795534168424638,
+    0.5228195500403672
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    0.46985081117794075,
+    0.7891943349333123,
+    0.718535114687765,
+    0.547909654851147
+   ],
+   "stored_best": 0.7366052772929862,
+   "stored_joint": 0.736606445882304,
+   "stored_parity": 0.736603771947066
+  },
+  {
+   "label": "refine6-2-003764",
+   "r": 6,
+   "sines": [
+    0.5252348967096623,
+    0.47625287974187813
+   ],
+   "perpendicular": 4,
+   "mask": 63,
+   "phases": [
+    -0.2714076034973198,
+    -0.009676316533836354,
+    0.06157608265143873,
+    -0.19477137856773008
+   ],
+   "stored_best": 0.7366255791729283,
+   "stored_joint": 0.7366267380233606,
+   "stored_parity": 0.7366240434782598
+  },
+  {
+   "label": "refine6-3-000523",
+   "r": 6,
+   "sines": [
+    0.5016901033559407,
+    0.5308679301069787,
+    0.4570671551846317
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    0.0174458594740942,
+    -0.18310011534772616,
+    -0.07578756043315275,
+    -0.1105575248212839,
+    -0.14759823238347827,
+    -0.104869073172179,
+    -0.034900220315088507,
+    0.17785042821722888
+   ],
+   "stored_best": 0.7192669740249302,
+   "stored_joint": 0.7192697638206762,
+   "stored_parity": 0.7192624771892655
+  },
+  {
+   "label": "refine6-3-000916",
+   "r": 6,
+   "sines": [
+    0.5364483192097396,
+    0.45012529894302133,
+    0.48160715408448596
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    -0.08396977474588146,
+    -0.1257702382929959,
+    -0.02417521846139195,
+    -0.049117691210283955,
+    -0.023185438946888133,
+    0.12921870582511666,
+    -0.1085828824195189,
+    0.06725015174935717
+   ],
+   "stored_best": 0.7188268604756991,
+   "stored_joint": 0.71882956419741,
+   "stored_parity": 0.7188222612625355
+  },
+  {
+   "label": "refine6-3-001179",
+   "r": 6,
+   "sines": [
+    0.6179947739201452,
+    0.5344092262967024,
+    0.5660492308961693
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    -0.07440618648732379,
+    0.09312904063465528,
+    -0.041856046656333246,
+    0.07817933379958408,
+    0.08401366649899236,
+    0.08835203535669904,
+    0.11922205367414868,
+    0.08078660082184584
+   ],
+   "stored_best": 0.725690703957445,
+   "stored_joint": 0.7256934890328208,
+   "stored_parity": 0.7256865609892957
+  },
+  {
+   "label": "refine6-3-001217",
+   "r": 6,
+   "sines": [
+    0.46503881495482347,
+    0.5167166377086687,
+    0.5597830187271029
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    -0.05725080011556986,
+    0.023754796580200067,
+    -0.03232007802893173,
+    0.06330873946270395,
+    -0.08119876091378468,
+    -0.005212869981164615,
+    0.020255702155390336,
+    0.10704170687203429
+   ],
+   "stored_best": 0.720730818766754,
+   "stored_joint": 0.7207335093992497,
+   "stored_parity": 0.7207263671448774
+  },
+  {
+   "label": "refine6-3-002219",
+   "r": 6,
+   "sines": [
+    0.5532380093936808,
+    0.5252369081554207,
+    0.5917168803080131
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    0.02851859549567279,
+    -0.03904828988977568,
+    -0.23322376677380377,
+    -0.007020071779459389,
+    -0.032275248476946315,
+    -0.08534500309735887,
+    -0.053169966092989226,
+    0.1819999861986597
+   ],
+   "stored_best": 0.7242396956131655,
+   "stored_joint": 0.7242425211322758,
+   "stored_parity": 0.7242355415920694
+  },
+  {
+   "label": "refine6-3-003297",
+   "r": 6,
+   "sines": [
+    0.4738203242432064,
+    0.5680170829364215,
+    0.5074095396885241
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    0.28927884940696125,
+    0.3630699425334502,
+    0.39963881075959967,
+    0.30552663402716407,
+    0.16039575801505623,
+    0.3893280079252974,
+    0.3864453853965639,
+    0.4453966489758037
+   ],
+   "stored_best": 0.720948809595573,
+   "stored_joint": 0.7209514688609387,
+   "stored_parity": 0.7209444311398847
+  },
+  {
+   "label": "refine6-3-003643",
+   "r": 6,
+   "sines": [
+    0.5762233940276928,
+    0.5360730674583465,
+    0.45143947479846247
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    -0.04165987677681086,
+    -0.11757411660407159,
+    -0.0947354396923295,
+    -0.017666024427090685,
+    -0.012404070879593259,
+    -0.06955355445831662,
+    0.02389142675799485,
+    0.12153837456879386
+   ],
+   "stored_best": 0.7214815382590419,
+   "stored_joint": 0.7214841686208305,
+   "stored_parity": 0.7214770258635261
+  },
+  {
+   "label": "refine6-3-003681",
+   "r": 6,
+   "sines": [
+    0.4795534168424638,
+    0.5228195500403672,
+    0.42275516239897115
+   ],
+   "perpendicular": 3,
+   "mask": 63,
+   "phases": [
+    -0.04748779674697835,
+    0.09138375377162186,
+    0.0033530538660701994,
+    -0.02552215635974039,
+    -0.03680404546083002,
+    -0.013918486575264174,
+    0.25160523538066987,
+    0.11265107692017902
+   ],
+   "stored_best": 0.7179543995184207,
+   "stored_joint": 0.7179569781227331,
+   "stored_parity": 0.717950057643217
+  },
+  {
+   "label": "refine6-4-001217",
+   "r": 6,
+   "sines": [
+    0.46503881495482347,
+    0.5167166377086687,
+    0.5597830187271029,
+    0.45178341901009844
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    -0.09476227444882201,
+    -0.05439373067206062,
+    0.11867388961616028,
+    -0.14168762561023665,
+    -0.21165016147839932,
+    -0.21568085143781038,
+    0.22316250706864574,
+    -0.08896626930978005,
+    -0.18062932426124728,
+    0.005700074278167372,
+    -0.12172060482735557,
+    -0.2374203925234786,
+    -0.11487529773323227,
+    0.02054410242835891,
+    0.17721888405571046,
+    0.009462574291413837
+   ],
+   "stored_best": 0.6984608537272029,
+   "stored_joint": 0.6984667118401517,
+   "stored_parity": 0.6984532225072023
+  },
+  {
+   "label": "refine6-4-001374",
+   "r": 6,
+   "sines": [
+    0.4931762511314446,
+    0.43991069961703033,
+    0.5034339496796747,
+    0.5308359802802443
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    -0.13252973437022386,
+    0.1562909788664131,
+    0.029692679003949625,
+    0.045037757598983985,
+    -0.15601707954130015,
+    0.08149211087464116,
+    0.0036393059765491014,
+    0.0371859602705704,
+    -0.09512681729370269,
+    0.06736785301038942,
+    0.120459672768711,
+    0.04618771453391039,
+    -0.09428570127884608,
+    0.03897230682250888,
+    0.1607490555864977,
+    0.0273630434159654
+   ],
+   "stored_best": 0.6974634925965356,
+   "stored_joint": 0.6974692642793294,
+   "stored_parity": 0.6974558768601876
+  },
+  {
+   "label": "refine6-4-001506",
+   "r": 6,
+   "sines": [
+    0.23638615680283692,
+    0.16439004934181867,
+    0.19832090011186665,
+    0.4562648179144162
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    -0.2124631351889275,
+    0.15672206054117138,
+    -0.08808748948150096,
+    0.03773688427219439,
+    -0.02818623587576165,
+    -0.12670223514786244,
+    -0.1387379129505701,
+    -0.034873676497424934,
+    0.03220466489258392,
+    0.11666957900704202,
+    -0.04268844998116519,
+    0.24739207283416773,
+    -0.11424912883077946,
+    -0.06093766648372274,
+    0.048705711470190705,
+    -0.14831421217501492
+   ],
+   "stored_best": 0.6782720680172648,
+   "stored_joint": 0.6782765848141986,
+   "stored_parity": 0.6782629931419379
+  },
+  {
+   "label": "refine6-4-001526",
+   "r": 6,
+   "sines": [
+    0.2849096180489141,
+    0.19594241662525747,
+    0.5578172738714784,
+    0.2293720205034333
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    -0.12445942950445889,
+    -0.027062564748738024,
+    -0.1602295291028602,
+    0.3066227803594363,
+    0.07067710828250681,
+    -0.0879418912733258,
+    -0.01445771165662385,
+    0.2664205306981035,
+    0.1916730337794253,
+    -0.026710990917124335,
+    0.009917381250445952,
+    0.21699159629334894,
+    0.2562343845743101,
+    -0.16040596146370908,
+    0.1052068753592303,
+    0.04108617985499337
+   ],
+   "stored_best": 0.6835037070051708,
+   "stored_joint": 0.6835080071541337,
+   "stored_parity": 0.6834943832060483
+  },
+  {
+   "label": "refine6-4-001713",
+   "r": 6,
+   "sines": [
+    0.3894035633911699,
+    0.616725609275818,
+    0.07517675440794847,
+    0.48900591339042876
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    -0.0824338057102821,
+    0.03904130719566025,
+    -0.37326184299836884,
+    -0.10224773206173485,
+    0.23949458196266024,
+    0.13977788972226776,
+    -0.16676056857756605,
+    -0.12839635504476501,
+    -0.15940323342992152,
+    -0.07698473108433454,
+    -0.084487807844886,
+    0.1812116862760634,
+    -0.030202291017980585,
+    -0.15590127628362901,
+    -0.0460196985566811,
+    -0.014972763910263701
+   ],
+   "stored_best": 0.6926384895175766,
+   "stored_joint": 0.692643229775821,
+   "stored_parity": 0.6926296684449751
+  },
+  {
+   "label": "refine6-4-001858",
+   "r": 6,
+   "sines": [
+    0.19407157594469027,
+    0.4727241736782162,
+    0.2293413849947683,
+    0.20239587822106841
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    -0.2435347839936385,
+    0.011621056629859896,
+    0.04943403468287811,
+    0.1370846251810489,
+    0.13190439931594597,
+    0.043700264153134105,
+    -0.07395589933020615,
+    0.142299524715111,
+    0.03111914697052163,
+    -0.18868161376601786,
+    0.09323444486478748,
+    0.16179024190627286,
+    0.15352586027761997,
+    0.1203380368295471,
+    0.2328848512963814,
+    -0.028756951294039528
+   ],
+   "stored_best": 0.6791112628668041,
+   "stored_joint": 0.679115906619683,
+   "stored_parity": 0.6791019398122684
+  },
+  {
+   "label": "refine6-4-002604",
+   "r": 6,
+   "sines": [
+    0.637896005240691,
+    0.39351323708069685,
+    0.18475210065480496,
+    0.19500230368612392
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    -0.22923320443924747,
+    -0.0929050223033669,
+    -0.01886559891233348,
+    -0.03918317722713018,
+    -0.09950540845264501,
+    0.051808239830921476,
+    0.11048282609291685,
+    0.15389661125642376,
+    0.11548966479794677,
+    0.09313819627149632,
+    0.009429254110386549,
+    -0.06951011924942829,
+    0.06421450093362349,
+    0.14308817132270327,
+    0.07227449529026955,
+    -0.039898672465851825
+   ],
+   "stored_best": 0.6882418614215258,
+   "stored_joint": 0.6882463673865659,
+   "stored_parity": 0.6882323553855869
+  },
+  {
+   "label": "refine6-4-003382",
+   "r": 6,
+   "sines": [
+    0.2984752581232897,
+    0.28407772442369605,
+    0.7212430273721111,
+    0.39923270129838784
+   ],
+   "perpendicular": 2,
+   "mask": 63,
+   "phases": [
+    0.07718216047584461,
+    0.08990133827223008,
+    0.1139103744452312,
+    0.12707144476053026,
+    -0.2597935236114399,
+    0.04015078223541061,
+    0.12738756787412622,
+    0.1721372158189346,
+    0.07692892582372883,
+    0.16719710138359217,
+    0.09562926333314162,
+    -0.04129571481449743,
+    0.03320764806274433,
+    0.15102469766232712,
+    0.14155785637936721,
+    0.2054274385893006
+   ],
+   "stored_best": 0.6949074096479163,
+   "stored_joint": 0.6949121614961328,
+   "stored_parity": 0.69489811369562
+  },
+  {
+   "label": "map4-0.484848-0.515152",
+   "r": 4,
+   "sines": [
+    0.48484848484848486,
+    0.5151515151515151
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6818256565986358,
+   "stored_joint": 0.6818535656204052,
+   "stored_parity": 0.6818256565986358
+  },
+  {
+   "label": "map4-0.484848-0.545455",
+   "r": 4,
+   "sines": [
+    0.48484848484848486,
+    0.5454545454545454
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6833906052624383,
+   "stored_joint": 0.6834184789976054,
+   "stored_parity": 0.6833906052624383
+  },
+  {
+   "label": "map4-0.515152-0.575758",
+   "r": 4,
+   "sines": [
+    0.5151515151515151,
+    0.5757575757575758
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6857588765716789,
+   "stored_joint": 0.6857862453459189,
+   "stored_parity": 0.6857588765716789
+  },
+  {
+   "label": "map4-0.515152-0.545455",
+   "r": 4,
+   "sines": [
+    0.5151515151515151,
+    0.5454545454545454
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6841865831683642,
+   "stored_joint": 0.6842138291972282,
+   "stored_parity": 0.6841865831683642
+  },
+  {
+   "label": "map4-0.545455-0.606061",
+   "r": 4,
+   "sines": [
+    0.5454545454545454,
+    0.6060606060606061
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6881389277082277,
+   "stored_joint": 0.688165831789002,
+   "stored_parity": 0.6881389277082277
+  },
+  {
+   "label": "map4-0.545455-0.575758",
+   "r": 4,
+   "sines": [
+    0.5454545454545454,
+    0.5757575757575758
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6865607134581049,
+   "stored_joint": 0.6865874642253675,
+   "stored_parity": 0.6865607134581049
+  },
+  {
+   "label": "map4-0.575758-0.636364",
+   "r": 4,
+   "sines": [
+    0.5757575757575758,
+    0.6363636363636364
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6905278454782393,
+   "stored_joint": 0.6905542127281767,
+   "stored_parity": 0.6905278454782393
+  },
+  {
+   "label": "map4-0.575758-0.606061",
+   "r": 4,
+   "sines": [
+    0.5757575757575758,
+    0.6060606060606061
+   ],
+   "perpendicular": 2,
+   "mask": 15,
+   "phases": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stored_best": 0.6889449739294995,
+   "stored_joint": 0.688971260920863,
+   "stored_parity": 0.6889449739294995
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+source/original/** -text
+*.zip -text
+*.npz -text
+*.tar.gz -text

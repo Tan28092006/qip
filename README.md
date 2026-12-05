@@ -1,6 +1,19 @@
 # Two-copy discrimination: verification files
 
-These checks accompany *When do two copies suffice to distinguish classes in a frozen quantum circuit?*
+These checks accompany *When do two copies suffice to distinguish qubit circle ensembles, and how much memory do they need?*
+
+## Reproduce the complete manuscript
+
+Use Python 3.13 on a CPU. Clone the repository and, for the exact release, check out the commit linked in the PDF. Install the recorded dependencies, then run:
+
+```sh
+python -m pip install -r requirements-reproduce.txt
+python reproduce.py
+```
+
+The final line must report `"all_ok": true`. `reproduction-report.json` records the commands, exit statuses and complete outputs. The runner checks file hashes before computation, requires all 56 selected instruments and all 1,080 noise settings, and regenerates the six kernel experiments from their saved seeds. It needs neither a GPU nor the private research repository.
+
+See [the claim-to-check map and historical-data warning](REPRODUCIBILITY.md). Run without `python -O`, since the exact certificates use assertions.
 
 - [Level-13 certificate, two-qubit instrument, sample-size calculation, and three-site grid](fablab-v2.4.40/).
 - [Appendix E four- to six-site results, earlier manuscript simulations, and the follow-up noise sweep](frontier-v2.4.41/).
